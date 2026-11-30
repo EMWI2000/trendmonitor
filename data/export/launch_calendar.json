@@ -75,7 +75,7 @@
   "brand": "ceciliebahnsen",
   "role": "benchmark",
   "week_start": "2026-09-07",
-  "products": 25
+  "products": 23
  },
  {
   "brand": "ceciliebahnsen",
@@ -186,6 +186,12 @@
   "products": 13
  },
  {
+  "brand": "day",
+  "role": "peer",
+  "week_start": "2026-11-30",
+  "products": 10
+ },
+ {
   "brand": "designersremix",
   "role": "peer",
   "week_start": "2026-10-12",
@@ -201,7 +207,7 @@
   "brand": "herskind",
   "role": "peer",
   "week_start": "2026-09-07",
-  "products": 4
+  "products": 2
  },
  {
   "brand": "herskind",
@@ -244,6 +250,12 @@
   "role": "peer",
   "week_start": "2026-11-23",
   "products": 6
+ },
+ {
+  "brand": "herskind",
+  "role": "peer",
+  "week_start": "2026-11-30",
+  "products": 43
  },
  {
   "brand": "madsnorgaard",
@@ -384,10 +396,16 @@
   "products": 4
  },
  {
+  "brand": "rabens",
+  "role": "peer",
+  "week_start": "2026-11-30",
+  "products": 2
+ },
+ {
   "brand": "rixo",
   "role": "international",
   "week_start": "2026-09-07",
-  "products": 4
+  "products": 2
  },
  {
   "brand": "rixo",
@@ -453,7 +471,7 @@
   "brand": "rodebjer",
   "role": "international",
   "week_start": "2026-09-07",
-  "products": 38
+  "products": 37
  },
  {
   "brand": "rodebjer",
@@ -616,5 +634,11 @@
   "role": "peer",
   "week_start": "2026-11-09",
   "products": 3
+ },
+ {
+  "brand": "stinegoya",
+  "role": "peer",
+  "week_start": "2026-11-30",
+  "products": 1
  }
 ]

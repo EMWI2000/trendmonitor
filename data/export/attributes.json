@@ -241,6 +241,16 @@
  },
  {
   "attribute": "colour_family",
+  "value": "orange",
+  "launched_n": 7,
+  "sold_out_n": 21,
+  "share_new": 0.004081632653061225,
+  "share_sold_out": 0.00529500756429652,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "colour_family",
   "value": "metallic",
   "launched_n": 20,
   "sold_out_n": 53,
@@ -256,16 +266,6 @@
   "sold_out_n": 88,
   "share_new": 0.008746355685131196,
   "share_sold_out": 0.022188603126575897,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "colour_family",
-  "value": "orange",
-  "launched_n": 7,
-  "sold_out_n": 21,
-  "share_new": 0.004081632653061225,
-  "share_sold_out": 0.00529500756429652,
   "demand_index": null,
   "low_n": false
  },
@@ -431,21 +431,21 @@
  },
  {
   "attribute": "material",
-  "value": "satin",
-  "launched_n": 25,
-  "sold_out_n": 84,
-  "share_new": 0.012254901960784314,
-  "share_sold_out": 0.01806451612903226,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "material",
   "value": "linen",
   "launched_n": 21,
   "sold_out_n": 55,
   "share_new": 0.010294117647058823,
   "share_sold_out": 0.011827956989247311,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "material",
+  "value": "satin",
+  "launched_n": 25,
+  "sold_out_n": 84,
+  "share_new": 0.012254901960784314,
+  "share_sold_out": 0.01806451612903226,
   "demand_index": null,
   "low_n": false
  },
@@ -591,21 +591,21 @@
  },
  {
   "attribute": "print",
-  "value": "animal",
-  "launched_n": 17,
-  "sold_out_n": 189,
-  "share_new": 0.019079685746352413,
-  "share_sold_out": 0.06737967914438503,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "print",
   "value": "paisley",
   "launched_n": 0,
   "sold_out_n": 17,
   "share_new": 0.0,
   "share_sold_out": 0.006060606060606061,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "print",
+  "value": "animal",
+  "launched_n": 17,
+  "sold_out_n": 189,
+  "share_new": 0.019079685746352413,
+  "share_sold_out": 0.06737967914438503,
   "demand_index": null,
   "low_n": false
  },
@@ -681,16 +681,6 @@
  },
  {
   "attribute": "silhouette",
-  "value": "pleated",
-  "launched_n": 19,
-  "sold_out_n": 76,
-  "share_new": 0.011728395061728396,
-  "share_sold_out": 0.02074802074802075,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "silhouette",
   "value": "balloon",
   "launched_n": 19,
   "sold_out_n": 69,
@@ -706,6 +696,16 @@
   "sold_out_n": 67,
   "share_new": 0.007407407407407408,
   "share_sold_out": 0.018291018291018292,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "silhouette",
+  "value": "pleated",
+  "launched_n": 19,
+  "sold_out_n": 76,
+  "share_new": 0.011728395061728396,
+  "share_sold_out": 0.02074802074802075,
   "demand_index": null,
   "low_n": false
  },

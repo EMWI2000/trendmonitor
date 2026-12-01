@@ -117,7 +117,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-09-07",
-  "products": 13
+  "products": 11
  },
  {
   "brand": "day",
@@ -189,7 +189,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-11-30",
-  "products": 10
+  "products": 13
  },
  {
   "brand": "designersremix",
@@ -207,7 +207,7 @@
   "brand": "herskind",
   "role": "peer",
   "week_start": "2026-09-07",
-  "products": 2
+  "products": 1
  },
  {
   "brand": "herskind",
@@ -261,7 +261,7 @@
   "brand": "madsnorgaard",
   "role": "peer",
   "week_start": "2026-09-07",
-  "products": 51
+  "products": 26
  },
  {
   "brand": "madsnorgaard",
@@ -346,12 +346,6 @@
   "role": "peer",
   "week_start": "2026-11-16",
   "products": 30
- },
- {
-  "brand": "rabens",
-  "role": "peer",
-  "week_start": "2026-09-07",
-  "products": 51
  },
  {
   "brand": "rabens",
@@ -468,10 +462,16 @@
   "products": 5
  },
  {
+  "brand": "rixo",
+  "role": "international",
+  "week_start": "2026-11-30",
+  "products": 37
+ },
+ {
   "brand": "rodebjer",
   "role": "international",
   "week_start": "2026-09-07",
-  "products": 37
+  "products": 29
  },
  {
   "brand": "rodebjer",

@@ -1,7 +1,7 @@
 {
- "report_date": "2026-12-03",
- "week_start": "2026-11-27",
- "latest_snapshot_date": "2026-12-03",
+ "report_date": "2026-12-04",
+ "week_start": "2026-11-28",
+ "latest_snapshot_date": "2026-12-04",
  "snapshot_dates": [
   "2026-10-11",
   "2026-10-16",
@@ -51,10 +51,11 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
- "weeks_of_history": 7,
- "calibration": true,
+ "weeks_of_history": 8,
+ "calibration": false,
  "taxonomy_version": "0.1",
  "self_brand": "baum",
  "thresholds": {
@@ -309,5 +310,5 @@
   "state": "Udsolgt-tilstand er et øjebliksbillede af varianter uden lager i dag, ikke en bevægelse.",
   "self_excluded": "Referencebrandet indgår aldrig i udsolgt-indekset."
  },
- "generated_at": "2026-12-03T03:48:23+00:00"
+ "generated_at": "2026-12-04T05:13:01+00:00"
 }

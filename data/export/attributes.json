@@ -121,16 +121,6 @@
  },
  {
   "attribute": "category",
-  "value": "shoes",
-  "launched_n": 3,
-  "sold_out_n": 52,
-  "share_new": 0.0015831134564643799,
-  "share_sold_out": 0.009041905755520779,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "category",
   "value": "swimwear",
   "launched_n": 20,
   "sold_out_n": 8,
@@ -138,6 +128,16 @@
   "share_sold_out": 0.0013910624239262736,
   "demand_index": null,
   "low_n": true
+ },
+ {
+  "attribute": "category",
+  "value": "shoes",
+  "launched_n": 3,
+  "sold_out_n": 52,
+  "share_new": 0.0015831134564643799,
+  "share_sold_out": 0.009041905755520779,
+  "demand_index": null,
+  "low_n": false
  },
  {
   "attribute": "colour_family",

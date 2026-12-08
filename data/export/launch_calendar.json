@@ -66,10 +66,10 @@
   "products": 49
  },
  {
-  "brand": "ceciliebahnsen",
-  "role": "benchmark",
-  "week_start": "2026-09-14",
-  "products": 2
+  "brand": "baum",
+  "role": "self",
+  "week_start": "2026-12-07",
+  "products": 9
  },
  {
   "brand": "ceciliebahnsen",
@@ -375,7 +375,7 @@
   "brand": "rixo",
   "role": "international",
   "week_start": "2026-09-14",
-  "products": 61
+  "products": 26
  },
  {
   "brand": "rixo",
@@ -447,7 +447,7 @@
   "brand": "rodebjer",
   "role": "international",
   "week_start": "2026-09-14",
-  "products": 4
+  "products": 2
  },
  {
   "brand": "rodebjer",

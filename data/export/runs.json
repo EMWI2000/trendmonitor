@@ -1,135 +1,5 @@
 [
  {
-  "run_date": "2026-11-23",
-  "brand": "baum",
-  "status": "ok",
-  "products": 353,
-  "variants": 2276,
-  "pages": 2,
-  "seconds": 5.0,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "ceciliebahnsen",
-  "status": "ok",
-  "products": 426,
-  "variants": 2070,
-  "pages": 2,
-  "seconds": 5.3,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "day",
-  "status": "ok",
-  "products": 882,
-  "variants": 5764,
-  "pages": 4,
-  "seconds": 10.5,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "designersremix",
-  "status": "ok",
-  "products": 63,
-  "variants": 417,
-  "pages": 1,
-  "seconds": 2.5,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "herskind",
-  "status": "ok",
-  "products": 1181,
-  "variants": 2492,
-  "pages": 5,
-  "seconds": 12.4,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "madsnorgaard",
-  "status": "ok",
-  "products": 1274,
-  "variants": 2106,
-  "pages": 6,
-  "seconds": 14.8,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "munthe",
-  "status": "http_error",
-  "products": 1000,
-  "variants": 0,
-  "pages": 4,
-  "seconds": 312.6,
-  "error": "giving up on https://munthe.com/products.json: http 429 (retry-after 60) on attempt 5"
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "rabens",
-  "status": "ok",
-  "products": 528,
-  "variants": 1534,
-  "pages": 3,
-  "seconds": 9.2,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "rixo",
-  "status": "ok",
-  "products": 822,
-  "variants": 5048,
-  "pages": 4,
-  "seconds": 10.1,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "rodebjer",
-  "status": "ok",
-  "products": 320,
-  "variants": 1085,
-  "pages": 2,
-  "seconds": 5.1,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "rouje",
-  "status": "ok",
-  "products": 733,
-  "variants": 2735,
-  "pages": 3,
-  "seconds": 7.8,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "skall",
-  "status": "ok",
-  "products": 438,
-  "variants": 2653,
-  "pages": 2,
-  "seconds": 4.7,
-  "error": null
- },
- {
-  "run_date": "2026-11-23",
-  "brand": "stinegoya",
-  "status": "ok",
-  "products": 283,
-  "variants": 1841,
-  "pages": 2,
-  "seconds": 4.7,
-  "error": null
- },
- {
   "run_date": "2026-11-24",
   "brand": "baum",
   "status": "ok",
@@ -1817,6 +1687,136 @@
   "variants": 1865,
   "pages": 2,
   "seconds": 5.1,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "baum",
+  "status": "ok",
+  "products": 535,
+  "variants": 3456,
+  "pages": 3,
+  "seconds": 7.3,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "ceciliebahnsen",
+  "status": "ok",
+  "products": 465,
+  "variants": 2246,
+  "pages": 2,
+  "seconds": 5.6,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "day",
+  "status": "ok",
+  "products": 850,
+  "variants": 5556,
+  "pages": 4,
+  "seconds": 10.7,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "designersremix",
+  "status": "ok",
+  "products": 61,
+  "variants": 403,
+  "pages": 1,
+  "seconds": 2.8,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "herskind",
+  "status": "ok",
+  "products": 1427,
+  "variants": 3874,
+  "pages": 6,
+  "seconds": 14.7,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "madsnorgaard",
+  "status": "ok",
+  "products": 1894,
+  "variants": 6355,
+  "pages": 8,
+  "seconds": 21.1,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "munthe",
+  "status": "http_error",
+  "products": 3000,
+  "variants": 0,
+  "pages": 12,
+  "seconds": 331.8,
+  "error": "giving up on https://munthe.com/products.json: http 429 (retry-after 60) on attempt 5"
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "rabens",
+  "status": "ok",
+  "products": 517,
+  "variants": 1523,
+  "pages": 3,
+  "seconds": 8.7,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "rixo",
+  "status": "ok",
+  "products": 791,
+  "variants": 5081,
+  "pages": 4,
+  "seconds": 10.1,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "rodebjer",
+  "status": "ok",
+  "products": 321,
+  "variants": 1075,
+  "pages": 2,
+  "seconds": 5.7,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "rouje",
+  "status": "ok",
+  "products": 644,
+  "variants": 2276,
+  "pages": 3,
+  "seconds": 7.6,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "skall",
+  "status": "ok",
+  "products": 445,
+  "variants": 2698,
+  "pages": 2,
+  "seconds": 5.3,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-08",
+  "brand": "stinegoya",
+  "status": "ok",
+  "products": 286,
+  "variants": 1865,
+  "pages": 2,
+  "seconds": 4.9,
   "error": null
  }
 ]

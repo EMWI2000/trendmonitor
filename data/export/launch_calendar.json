@@ -2,12 +2,6 @@
  {
   "brand": "baum",
   "role": "self",
-  "week_start": "2026-09-14",
-  "products": 11
- },
- {
-  "brand": "baum",
-  "role": "self",
   "week_start": "2026-09-21",
   "products": 7
  },
@@ -116,12 +110,6 @@
  {
   "brand": "day",
   "role": "peer",
-  "week_start": "2026-09-14",
-  "products": 17
- },
- {
-  "brand": "day",
-  "role": "peer",
   "week_start": "2026-09-21",
   "products": 4
  },
@@ -189,7 +177,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-12-07",
-  "products": 7
+  "products": 8
  },
  {
   "brand": "designersremix",
@@ -447,13 +435,7 @@
   "brand": "rixo",
   "role": "international",
   "week_start": "2026-12-07",
-  "products": 2
- },
- {
-  "brand": "rodebjer",
-  "role": "international",
-  "week_start": "2026-09-14",
-  "products": 2
+  "products": 14
  },
  {
   "brand": "rodebjer",
@@ -496,12 +478,6 @@
   "role": "international",
   "week_start": "2026-12-07",
   "products": 1
- },
- {
-  "brand": "rouje",
-  "role": "international",
-  "week_start": "2026-09-14",
-  "products": 7
  },
  {
   "brand": "rouje",

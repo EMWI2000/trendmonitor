@@ -1,10 +1,10 @@
 {
- "report_date": "2026-12-10",
- "latest_snapshot_date": "2026-12-10",
+ "report_date": "2026-12-11",
+ "latest_snapshot_date": "2026-12-11",
  "self_brand": "baum",
  "self_name": "Baum und Pferdgarten",
  "calibration": false,
- "weeks_of_history": 8,
+ "weeks_of_history": 9,
  "note": "Hypoteser til test, ikke konklusioner: faste regler over tilstanden i seneste snapshot holdt op mod referencebrandets eget sortiment. Ingen salgstal.",
  "rules": {
   "over_index": 1.25,
@@ -25,21 +25,21 @@
   {
    "kind": "white_space",
    "title": "Hvidt felt: silhuet wide-leg",
-   "text": "Hos peers er 53 % af nyheder lanceret inden for 8 uger med wide-leg uden lager mod 39 % i gennemsnit (indeks 1.38, n=345). Baum und Pferdgarten har 4 % af sine live varianter i wide-leg mod peers' 7 %.",
+   "text": "Hos peers er 54 % af nyheder lanceret inden for 8 uger med wide-leg uden lager mod 39 % i gennemsnit (indeks 1.38, n=346). Baum und Pferdgarten har 4 % af sine live varianter i wide-leg mod peers' 7 %.",
    "action": "Test wide-leg i næste drop i begrænset dybde, og følg indekset ugentligt, før dybden øges.",
    "attribute": "silhouette",
    "value": "wide-leg",
    "scope": "new",
-   "peer_index": 1.384,
-   "peer_n": 345,
-   "peer_live_n": 648,
-   "peer_share": 0.07330316742081448,
-   "peer_unavailable_share": 0.5324074074074074,
-   "avg_unavailable_share": 0.3850011663167716,
+   "peer_index": 1.382,
+   "peer_n": 346,
+   "peer_live_n": 643,
+   "peer_share": 0.07333485401459854,
+   "peer_unavailable_share": 0.5381026438569206,
+   "avg_unavailable_share": 0.3898165569143932,
    "self_share": 0.03543307086614173,
-   "self_unavailable_share": 0.18518518518518517,
+   "self_unavailable_share": 0.14814814814814814,
    "self_n": 27,
-   "strength": 6.039674893666677,
+   "strength": 6.012337900883635,
    "low_n": false,
    "evidence": "sold_out_state[new] × positioning.mix; variants in the latest snapshot",
    "rank": 1,
@@ -48,21 +48,21 @@
   {
    "kind": "white_space",
    "title": "Hvidt felt: anledning work",
-   "text": "Hos peers er 46 % af nyheder lanceret inden for 8 uger med work uden lager mod 36 % i gennemsnit (indeks 1.27, n=584). Baum und Pferdgarten har 1 % af sine live varianter i work mod peers' 35 %.",
+   "text": "Hos peers er 47 % af nyheder lanceret inden for 8 uger med work uden lager mod 36 % i gennemsnit (indeks 1.28, n=573). Baum und Pferdgarten har 1 % af sine live varianter i work mod peers' 34 %.",
    "action": "Test work i næste drop i begrænset dybde, og følg indekset ugentligt, før dybden øges.",
    "attribute": "occasion",
    "value": "work",
    "scope": "new",
-   "peer_index": 1.268,
-   "peer_n": 584,
-   "peer_live_n": 1274,
-   "peer_share": 0.3461016028253192,
-   "peer_unavailable_share": 0.45839874411302983,
-   "avg_unavailable_share": 0.36158652540070635,
+   "peer_index": 1.277,
+   "peer_n": 573,
+   "peer_live_n": 1232,
+   "peer_share": 0.33707250341997264,
+   "peer_unavailable_share": 0.4650974025974026,
+   "avg_unavailable_share": 0.36415868673050616,
    "self_share": 0.00980392156862745,
    "self_unavailable_share": 0.8571428571428571,
    "self_n": 7,
-   "strength": 5.733116811932485,
+   "strength": 5.8564600011734536,
    "low_n": false,
    "evidence": "sold_out_state[new] × positioning.mix; variants in the latest snapshot",
    "rank": 2,
@@ -71,48 +71,25 @@
   {
    "kind": "strength",
    "title": "Styrke at holde: print dot",
-   "text": "Hos peers er 45 % af alle live varianter med dot uden lager mod 34 % i gennemsnit (indeks 1.31, n=347). Baum und Pferdgarten har 6 % af sine live varianter i dot mod peers' 5 %. 21 % af Baum und Pferdgartens egne dot-varianter er uden lager.",
+   "text": "Hos peers er 44 % af alle live varianter med dot uden lager mod 34 % i gennemsnit (indeks 1.31, n=344). Baum und Pferdgarten har 6 % af sine live varianter i dot mod peers' 5 %. 22 % af Baum und Pferdgartens egne dot-varianter er uden lager.",
    "action": "Sikr dybde og genopfyldning på dot, og tjek størrelseskurven, så de små størrelser ikke løber tør først.",
    "attribute": "print",
    "value": "dot",
    "scope": "all",
-   "peer_index": 1.314,
-   "peer_n": 347,
+   "peer_index": 1.306,
+   "peer_n": 344,
    "peer_live_n": 778,
-   "peer_share": 0.04554235204589358,
-   "peer_unavailable_share": 0.44601542416452444,
-   "avg_unavailable_share": 0.3421588594704684,
-   "self_share": 0.05916030534351145,
-   "self_unavailable_share": 0.2129032258064516,
+   "peer_share": 0.0452562387295678,
+   "peer_unavailable_share": 0.442159383033419,
+   "avg_unavailable_share": 0.34091179621473633,
+   "self_share": 0.05913773368943152,
+   "self_unavailable_share": 0.21935483870967742,
    "self_n": 155,
-   "strength": 5.082150904748035,
+   "strength": 4.958502990124874,
    "low_n": false,
    "evidence": "sold_out_state[all] × positioning.mix; variants in the latest snapshot",
    "rank": 3,
    "attribute_label": "print"
-  },
-  {
-   "kind": "risk",
-   "title": "Risiko: ærme puff",
-   "text": "Hos peers er kun 24 % af alle live varianter med puff uden lager mod 36 % i gennemsnit (indeks 0.68, n=118). Baum und Pferdgarten har 5 % af sine live varianter i puff mod peers' 4 %.",
-   "action": "Overvej dybden på puff i kommende drops, og planlæg nedsættelserne, frem for at blive fanget med lager.",
-   "attribute": "sleeve",
-   "value": "puff",
-   "scope": "all",
-   "peer_index": 0.676,
-   "peer_n": 118,
-   "peer_live_n": 483,
-   "peer_share": 0.03501522401043932,
-   "peer_unavailable_share": 0.2443064182194617,
-   "avg_unavailable_share": 0.3614951356886841,
-   "self_share": 0.053946053946053944,
-   "self_unavailable_share": 0.2222222222222222,
-   "self_n": 54,
-   "strength": 4.250943791567611,
-   "low_n": false,
-   "evidence": "sold_out_state[all] × positioning.mix; variants in the latest snapshot",
-   "rank": 4,
-   "attribute_label": "ærme"
   },
   {
    "kind": "sizes",
@@ -122,28 +99,28 @@
    "sizes": [
     {
      "size": "44",
-     "peer_share": 0.5905680600214362,
-     "peer_n": 933,
-     "self_share": 0.45390070921985815
+     "peer_share": 0.5869797225186766,
+     "peer_n": 937,
+     "self_share": 0.45229681978798586
     },
     {
      "size": "32",
-     "peer_share": 0.5160349854227405,
-     "peer_n": 1372,
-     "self_share": 0.41843971631205673
+     "peer_share": 0.5192727272727272,
+     "peer_n": 1375,
+     "self_share": 0.4204946996466431
     },
     {
      "size": "XXS",
-     "peer_share": 0.512779552715655,
+     "peer_share": 0.5111821086261981,
      "peer_n": 626,
      "self_share": 0.3630573248407643
     }
    ],
-   "avg_unavailable_share": 0.3429332445480273,
-   "strength": 2.4763481547340893,
+   "avg_unavailable_share": 0.3435460403242569,
+   "strength": 2.4343368219441968,
    "low_n": false,
    "evidence": "size_depletion, peers aggregated per size; canonical alpha and numeric sizes only",
-   "rank": 5,
+   "rank": 4,
    "attribute_label": null
   },
   {
@@ -157,7 +134,7 @@
    "strength": 0.4545454545454546,
    "low_n": false,
    "evidence": "brands.markdown_share (compare_at_price > price) in the latest snapshot",
-   "rank": 6,
+   "rank": 5,
    "attribute_label": null
   },
   {
@@ -168,19 +145,19 @@
    "brands": [
     {
      "brand": "day",
-     "style_distance": 0.3099229286797568,
+     "style_distance": 0.31023234725754256,
      "price_index": 0.5630026809651475,
      "overlap_with_self": 0.5363636363636364
     },
     {
      "brand": "madsnorgaard",
-     "style_distance": 0.3247739192814414,
+     "style_distance": 0.324341400627968,
      "price_index": 0.39999999999999997,
      "overlap_with_self": 0.46048109965635736
     },
     {
      "brand": "rabens",
-     "style_distance": 0.3320564861833008,
+     "style_distance": 0.33345369786968565,
      "price_index": 0.975,
      "overlap_with_self": 0.5510204081632653
     }
@@ -188,7 +165,7 @@
    "strength": 1.0,
    "low_n": false,
    "evidence": "positioning.distances: weighted Jensen–Shannon distance on the attribute mix",
-   "rank": 7,
+   "rank": 6,
    "attribute_label": null
   }
  ]

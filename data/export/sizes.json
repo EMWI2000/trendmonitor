@@ -1,22 +1,32 @@
 [
  {
   "brand": "baum",
-  "size": "44",
-  "n": 8
- },
- {
-  "brand": "baum",
   "size": "42",
-  "n": 7
+  "n": 6
  },
  {
   "brand": "baum",
   "size": "36",
-  "n": 5
+  "n": 4
  },
  {
   "brand": "baum",
-  "size": "32",
+  "size": "44",
+  "n": 4
+ },
+ {
+  "brand": "baum",
+  "size": "M",
+  "n": 3
+ },
+ {
+  "brand": "baum",
+  "size": "38",
+  "n": 3
+ },
+ {
+  "brand": "baum",
+  "size": "34",
   "n": 2
  },
  {
@@ -26,7 +36,7 @@
  },
  {
   "brand": "baum",
-  "size": "XL",
+  "size": "32",
   "n": 2
  },
  {
@@ -36,17 +46,12 @@
  },
  {
   "brand": "baum",
-  "size": "M",
-  "n": 2
+  "size": "XL",
+  "n": 1
  },
  {
   "brand": "baum",
   "size": "L",
-  "n": 2
- },
- {
-  "brand": "baum",
-  "size": "34",
   "n": 1
  },
  {
@@ -62,6 +67,11 @@
  {
   "brand": "ceciliebahnsen",
   "size": "UK8",
+  "n": 2
+ },
+ {
+  "brand": "ceciliebahnsen",
+  "size": "UK14",
   "n": 1
  },
  {
@@ -76,28 +86,28 @@
  },
  {
   "brand": "ceciliebahnsen",
-  "size": "UK14",
+  "size": "UK16",
   "n": 1
  },
  {
   "brand": "ceciliebahnsen",
-  "size": "UK16",
+  "size": "UK6",
   "n": 1
  },
  {
   "brand": "day",
   "size": "42",
-  "n": 27
- },
- {
-  "brand": "day",
-  "size": "36",
-  "n": 19
+  "n": 24
  },
  {
   "brand": "day",
   "size": "40",
-  "n": 19
+  "n": 22
+ },
+ {
+  "brand": "day",
+  "size": "36",
+  "n": 17
  },
  {
   "brand": "day",
@@ -111,23 +121,23 @@
  },
  {
   "brand": "day",
+  "size": "M",
+  "n": 12
+ },
+ {
+  "brand": "day",
   "size": "S",
-  "n": 10
+  "n": 11
  },
  {
   "brand": "day",
   "size": "44",
-  "n": 10
- },
- {
-  "brand": "day",
-  "size": "M",
-  "n": 10
+  "n": 9
  },
  {
   "brand": "day",
   "size": "L",
-  "n": 7
+  "n": 8
  },
  {
   "brand": "day",
@@ -137,7 +147,7 @@
  {
   "brand": "day",
   "size": "XL",
-  "n": 4
+  "n": 5
  },
  {
   "brand": "day",
@@ -151,12 +161,7 @@
  },
  {
   "brand": "day",
-  "size": "41",
-  "n": 1
- },
- {
-  "brand": "day",
-  "size": "S/M",
+  "size": "XXL",
   "n": 1
  },
  {
@@ -165,9 +170,14 @@
   "n": 1
  },
  {
+  "brand": "day",
+  "size": "S/M",
+  "n": 1
+ },
+ {
   "brand": "designersremix",
   "size": "38",
-  "n": 2
+  "n": 1
  },
  {
   "brand": "herskind",
@@ -177,7 +187,7 @@
  {
   "brand": "herskind",
   "size": "34",
-  "n": 16
+  "n": 12
  },
  {
   "brand": "herskind",
@@ -187,7 +197,7 @@
  {
   "brand": "herskind",
   "size": "40",
-  "n": 9
+  "n": 11
  },
  {
   "brand": "herskind",
@@ -197,37 +207,32 @@
  {
   "brand": "herskind",
   "size": "42",
-  "n": 6
- },
- {
-  "brand": "herskind",
-  "size": "M",
-  "n": 3
- },
- {
-  "brand": "herskind",
-  "size": "XS",
-  "n": 3
+  "n": 4
  },
  {
   "brand": "herskind",
   "size": "S",
-  "n": 3
- },
- {
-  "brand": "herskind",
-  "size": "L",
   "n": 2
  },
  {
   "brand": "herskind",
-  "size": "XL",
+  "size": "M",
+  "n": 1
+ },
+ {
+  "brand": "herskind",
+  "size": "L",
+  "n": 1
+ },
+ {
+  "brand": "herskind",
+  "size": "XS",
   "n": 1
  },
  {
   "brand": "madsnorgaard",
   "size": "M",
-  "n": 25
+  "n": 22
  },
  {
   "brand": "madsnorgaard",
@@ -242,7 +247,7 @@
  {
   "brand": "madsnorgaard",
   "size": "XXL",
-  "n": 15
+  "n": 14
  },
  {
   "brand": "madsnorgaard",
@@ -251,13 +256,8 @@
  },
  {
   "brand": "madsnorgaard",
-  "size": "XS",
-  "n": 5
- },
- {
-  "brand": "madsnorgaard",
   "size": "42",
-  "n": 4
+  "n": 3
  },
  {
   "brand": "madsnorgaard",
@@ -267,16 +267,21 @@
  {
   "brand": "madsnorgaard",
   "size": "XXXL",
+  "n": 3
+ },
+ {
+  "brand": "madsnorgaard",
+  "size": "XS",
   "n": 2
+ },
+ {
+  "brand": "madsnorgaard",
+  "size": "48",
+  "n": 1
  },
  {
   "brand": "madsnorgaard",
   "size": "46",
-  "n": 2
- },
- {
-  "brand": "madsnorgaard",
-  "size": "36",
   "n": 1
  },
  {
@@ -286,17 +291,17 @@
  },
  {
   "brand": "madsnorgaard",
-  "size": "48",
+  "size": "36",
   "n": 1
  },
  {
   "brand": "rabens",
-  "size": "XS",
+  "size": "M",
   "n": 6
  },
  {
   "brand": "rabens",
-  "size": "M",
+  "size": "XS",
   "n": 5
  },
  {
@@ -307,22 +312,7 @@
  {
   "brand": "rabens",
   "size": "S",
-  "n": 3
- },
- {
-  "brand": "rabens",
-  "size": "26",
   "n": 2
- },
- {
-  "brand": "rabens",
-  "size": "30",
-  "n": 1
- },
- {
-  "brand": "rabens",
-  "size": "25",
-  "n": 1
  },
  {
   "brand": "rabens",
@@ -332,6 +322,21 @@
  {
   "brand": "rabens",
   "size": "L/XL",
+  "n": 1
+ },
+ {
+  "brand": "rabens",
+  "size": "25",
+  "n": 1
+ },
+ {
+  "brand": "rabens",
+  "size": "26",
+  "n": 1
+ },
+ {
+  "brand": "rabens",
+  "size": "30",
   "n": 1
  },
  {
@@ -346,63 +351,58 @@
  },
  {
   "brand": "rodebjer",
-  "size": "S",
-  "n": 8
- },
- {
-  "brand": "rodebjer",
-  "size": "M",
-  "n": 8
+  "size": "L",
+  "n": 1
  },
  {
   "brand": "rodebjer",
   "size": "XS",
-  "n": 7
+  "n": 1
  },
  {
   "brand": "rodebjer",
-  "size": "L",
-  "n": 6
+  "size": "M",
+  "n": 1
  },
  {
   "brand": "rodebjer",
-  "size": "XL",
-  "n": 6
+  "size": "S",
+  "n": 1
  },
  {
   "brand": "rouje",
   "size": "42",
-  "n": 19
- },
- {
-  "brand": "rouje",
-  "size": "34",
-  "n": 17
- },
- {
-  "brand": "rouje",
-  "size": "40",
-  "n": 17
+  "n": 15
  },
  {
   "brand": "rouje",
   "size": "38",
-  "n": 16
+  "n": 15
+ },
+ {
+  "brand": "rouje",
+  "size": "40",
+  "n": 14
+ },
+ {
+  "brand": "rouje",
+  "size": "34",
+  "n": 13
  },
  {
   "brand": "rouje",
   "size": "36",
-  "n": 16
+  "n": 13
  },
  {
   "brand": "rouje",
   "size": "L",
-  "n": 4
+  "n": 3
  },
  {
   "brand": "rouje",
   "size": "M",
-  "n": 4
+  "n": 2
  },
  {
   "brand": "rouje",
@@ -411,8 +411,8 @@
  },
  {
   "brand": "rouje",
-  "size": "29",
-  "n": 2
+  "size": "39",
+  "n": 1
  },
  {
   "brand": "rouje",
@@ -421,18 +421,18 @@
  },
  {
   "brand": "rouje",
-  "size": "44",
+  "size": "29",
   "n": 1
  },
  {
   "brand": "rouje",
-  "size": "24",
+  "size": "28",
   "n": 1
  },
  {
   "brand": "skall",
   "size": "42",
-  "n": 6
+  "n": 7
  },
  {
   "brand": "skall",
@@ -472,7 +472,7 @@
  {
   "brand": "stinegoya",
   "size": "S",
-  "n": 4
+  "n": 3
  },
  {
   "brand": "stinegoya",
@@ -481,18 +481,8 @@
  },
  {
   "brand": "stinegoya",
-  "size": "XXS",
-  "n": 2
- },
- {
-  "brand": "stinegoya",
-  "size": "M",
-  "n": 2
- },
- {
-  "brand": "stinegoya",
   "size": "XL",
-  "n": 1
+  "n": 2
  },
  {
   "brand": "stinegoya",
@@ -506,7 +496,17 @@
  },
  {
   "brand": "stinegoya",
+  "size": "M",
+  "n": 1
+ },
+ {
+  "brand": "stinegoya",
   "size": "28",
+  "n": 1
+ },
+ {
+  "brand": "stinegoya",
+  "size": "XXS",
   "n": 1
  },
  {

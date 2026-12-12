@@ -1,52 +1,59 @@
 [
  {
   "attribute": "category",
-  "value": "knit",
-  "this_week": 106,
-  "baseline_median": 69.0,
-  "baseline_mad": 10.5
+  "value": "blazer",
+  "this_week": 24,
+  "baseline_median": 14.5,
+  "baseline_mad": 3.0
  },
  {
   "attribute": "category",
   "value": "shirt",
   "this_week": 51,
   "baseline_median": 32.0,
-  "baseline_mad": 5.5
- },
- {
-  "attribute": "category",
-  "value": "shoes",
-  "this_week": 9,
-  "baseline_median": 4.0,
-  "baseline_mad": 1.5
+  "baseline_mad": 6.0
  },
  {
   "attribute": "category",
   "value": "shorts",
-  "this_week": 14,
-  "baseline_median": 4.5,
-  "baseline_mad": 1.5
+  "this_week": 12,
+  "baseline_median": 5.5,
+  "baseline_mad": 2.0
+ },
+ {
+  "attribute": "colour_family",
+  "value": "black",
+  "this_week": 159,
+  "baseline_median": 122.0,
+  "baseline_mad": 10.0
  },
  {
   "attribute": "colour_family",
   "value": "navy",
-  "this_week": 29,
-  "baseline_median": 15.0,
+  "this_week": 24,
+  "baseline_median": 16.5,
   "baseline_mad": 2.5
  },
  {
   "attribute": "colour_family",
   "value": "purple",
-  "this_week": 11,
+  "this_week": 13,
   "baseline_median": 4.5,
-  "baseline_mad": 2.0
+  "baseline_mad": 1.5
+ },
+ {
+  "attribute": "material",
+  "value": "cotton",
+  "this_week": 196,
+  "baseline_median": 126.0,
+  "baseline_mad": 16.5
  },
  {
   "attribute": "material",
   "value": "lace",
-  "this_week": 66,
-  "baseline_median": 31.0,
-  "baseline_mad": 5.0
+  "this_week": 62,
+  "baseline_median": 32.5,
+  "baseline_mad": 4.0
  },
  {
   "attribute": "material",
@@ -56,31 +63,10 @@
   "baseline_mad": 1.5
  },
  {
-  "attribute": "material",
-  "value": "wool",
-  "this_week": 91,
-  "baseline_median": 52.5,
-  "baseline_mad": 6.0
- },
- {
-  "attribute": "print",
-  "value": "logo",
-  "this_week": 41,
-  "baseline_median": 15.0,
-  "baseline_mad": 4.0
- },
- {
-  "attribute": "silhouette",
-  "value": "straight",
-  "this_week": 103,
-  "baseline_median": 72.5,
-  "baseline_mad": 9.5
- },
- {
-  "attribute": "sleeve",
-  "value": "puff",
-  "this_week": 14,
-  "baseline_median": 7.0,
-  "baseline_mad": 2.0
+  "attribute": "occasion",
+  "value": "lounge",
+  "this_week": 72,
+  "baseline_median": 41.5,
+  "baseline_mad": 7.5
  }
 ]

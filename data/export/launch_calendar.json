@@ -111,7 +111,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-09-21",
-  "products": 4
+  "products": 2
  },
  {
   "brand": "day",
@@ -201,7 +201,7 @@
   "brand": "herskind",
   "role": "peer",
   "week_start": "2026-09-21",
-  "products": 13
+  "products": 12
  },
  {
   "brand": "herskind",
@@ -243,7 +243,7 @@
   "brand": "madsnorgaard",
   "role": "peer",
   "week_start": "2026-09-21",
-  "products": 5
+  "products": 4
  },
  {
   "brand": "madsnorgaard",
@@ -441,7 +441,7 @@
   "brand": "rodebjer",
   "role": "international",
   "week_start": "2026-09-21",
-  "products": 8
+  "products": 3
  },
  {
   "brand": "rodebjer",

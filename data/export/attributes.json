@@ -121,16 +121,6 @@
  },
  {
   "attribute": "category",
-  "value": "swimwear",
-  "launched_n": 20,
-  "sold_out_n": 7,
-  "share_new": 0.010319917440660475,
-  "share_sold_out": 0.001245995016019936,
-  "demand_index": null,
-  "low_n": true
- },
- {
-  "attribute": "category",
   "value": "shoes",
   "launched_n": 6,
   "sold_out_n": 50,
@@ -138,6 +128,16 @@
   "share_sold_out": 0.0088999644001424,
   "demand_index": null,
   "low_n": false
+ },
+ {
+  "attribute": "category",
+  "value": "swimwear",
+  "launched_n": 20,
+  "sold_out_n": 7,
+  "share_new": 0.010319917440660475,
+  "share_sold_out": 0.001245995016019936,
+  "demand_index": null,
+  "low_n": true
  },
  {
   "attribute": "colour_family",
@@ -231,6 +231,26 @@
  },
  {
   "attribute": "colour_family",
+  "value": "metallic",
+  "launched_n": 17,
+  "sold_out_n": 47,
+  "share_new": 0.009518477043673012,
+  "share_sold_out": 0.010573678290213724,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "colour_family",
+  "value": "yellow",
+  "launched_n": 20,
+  "sold_out_n": 88,
+  "share_new": 0.011198208286674132,
+  "share_sold_out": 0.019797525309336334,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "colour_family",
   "value": "multi",
   "launched_n": 33,
   "sold_out_n": 125,
@@ -256,26 +276,6 @@
   "sold_out_n": 47,
   "share_new": 0.011198208286674132,
   "share_sold_out": 0.010573678290213724,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "colour_family",
-  "value": "metallic",
-  "launched_n": 17,
-  "sold_out_n": 47,
-  "share_new": 0.009518477043673012,
-  "share_sold_out": 0.010573678290213724,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "colour_family",
-  "value": "yellow",
-  "launched_n": 20,
-  "sold_out_n": 88,
-  "share_new": 0.011198208286674132,
-  "share_sold_out": 0.019797525309336334,
   "demand_index": null,
   "low_n": false
  },
@@ -591,21 +591,21 @@
  },
  {
   "attribute": "print",
-  "value": "paisley",
-  "launched_n": 3,
-  "sold_out_n": 15,
-  "share_new": 0.003080082135523614,
-  "share_sold_out": 0.004911591355599214,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "print",
   "value": "solid",
   "launched_n": 18,
   "sold_out_n": 23,
   "share_new": 0.018480492813141684,
   "share_sold_out": 0.007531106745252128,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "print",
+  "value": "paisley",
+  "launched_n": 3,
+  "sold_out_n": 15,
+  "share_new": 0.003080082135523614,
+  "share_sold_out": 0.004911591355599214,
   "demand_index": null,
   "low_n": false
  },
@@ -681,16 +681,6 @@
  },
  {
   "attribute": "silhouette",
-  "value": "pleated",
-  "launched_n": 15,
-  "sold_out_n": 82,
-  "share_new": 0.010721944245889922,
-  "share_sold_out": 0.01974000962927299,
-  "demand_index": null,
-  "low_n": false
- },
- {
-  "attribute": "silhouette",
   "value": "balloon",
   "launched_n": 19,
   "sold_out_n": 61,
@@ -706,6 +696,16 @@
   "sold_out_n": 74,
   "share_new": 0.007147962830593281,
   "share_sold_out": 0.01781415503129514,
+  "demand_index": null,
+  "low_n": false
+ },
+ {
+  "attribute": "silhouette",
+  "value": "pleated",
+  "launched_n": 15,
+  "sold_out_n": 82,
+  "share_new": 0.010721944245889922,
+  "share_sold_out": 0.01974000962927299,
   "demand_index": null,
   "low_n": false
  },

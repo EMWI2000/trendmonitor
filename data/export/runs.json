@@ -1566,7 +1566,7 @@
   "products": 535,
   "variants": 3453,
   "pages": 3,
-  "seconds": 7.5,
+  "seconds": 7.4,
   "error": null
  },
  {
@@ -1576,7 +1576,7 @@
   "products": 486,
   "variants": 2201,
   "pages": 2,
-  "seconds": 6.2,
+  "seconds": 4.9,
   "error": null
  },
  {
@@ -1584,9 +1584,9 @@
   "brand": "day",
   "status": "ok",
   "products": 862,
-  "variants": 5604,
+  "variants": 5605,
   "pages": 4,
-  "seconds": 11.5,
+  "seconds": 10.8,
   "error": null
  },
  {
@@ -1596,47 +1596,47 @@
   "products": 91,
   "variants": 463,
   "pages": 1,
-  "seconds": 3.2,
+  "seconds": 2.7,
   "error": null
  },
  {
   "run_date": "2026-12-16",
   "brand": "herskind",
-  "status": "http_error",
-  "products": 1000,
-  "variants": 0,
-  "pages": 4,
-  "seconds": 313.1,
-  "error": "giving up on https://www.birgitteherskind.com/products.json: http 429 (retry-after 60) on attempt 5"
+  "status": "ok",
+  "products": 1427,
+  "variants": 3884,
+  "pages": 6,
+  "seconds": 14.8,
+  "error": null
  },
  {
   "run_date": "2026-12-16",
   "brand": "madsnorgaard",
-  "status": "http_error",
-  "products": 1000,
-  "variants": 0,
-  "pages": 4,
-  "seconds": 314.2,
-  "error": "giving up on https://www.madsnorgaard.com/products.json: http 429 (retry-after 60) on attempt 5"
+  "status": "ok",
+  "products": 2134,
+  "variants": 7608,
+  "pages": 9,
+  "seconds": 24.1,
+  "error": null
  },
  {
   "run_date": "2026-12-16",
   "brand": "munthe",
   "status": "http_error",
-  "products": 500,
+  "products": 250,
   "variants": 0,
-  "pages": 2,
-  "seconds": 368.2,
+  "pages": 1,
+  "seconds": 425.4,
   "error": "giving up on https://munthe.com/products.json: http 429 (retry-after 60) on attempt 5"
  },
  {
   "run_date": "2026-12-16",
   "brand": "rabens",
   "status": "ok",
-  "products": 549,
-  "variants": 1588,
+  "products": 554,
+  "variants": 1609,
   "pages": 3,
-  "seconds": 10.0,
+  "seconds": 8.9,
   "error": null
  },
  {
@@ -1644,29 +1644,29 @@
   "brand": "rixo",
   "status": "ok",
   "products": 805,
-  "variants": 5205,
+  "variants": 5190,
   "pages": 4,
-  "seconds": 10.2,
+  "seconds": 10.0,
   "error": null
  },
  {
   "run_date": "2026-12-16",
   "brand": "rodebjer",
   "status": "ok",
-  "products": 321,
-  "variants": 1070,
+  "products": 322,
+  "variants": 1075,
   "pages": 2,
-  "seconds": 6.2,
+  "seconds": 5.4,
   "error": null
  },
  {
   "run_date": "2026-12-16",
   "brand": "rouje",
   "status": "ok",
-  "products": 645,
-  "variants": 2573,
+  "products": 646,
+  "variants": 2578,
   "pages": 3,
-  "seconds": 8.4,
+  "seconds": 8.1,
   "error": null
  },
  {
@@ -1686,7 +1686,7 @@
   "products": 286,
   "variants": 1872,
   "pages": 2,
-  "seconds": 5.1,
+  "seconds": 5.0,
   "error": null
  }
 ]

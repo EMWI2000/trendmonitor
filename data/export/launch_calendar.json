@@ -294,6 +294,12 @@
   "products": 157
  },
  {
+  "brand": "madsnorgaard",
+  "role": "peer",
+  "week_start": "2026-12-14",
+  "products": 16
+ },
+ {
   "brand": "munthe",
   "role": "peer",
   "week_start": "2026-09-21",
@@ -375,7 +381,7 @@
   "brand": "rabens",
   "role": "peer",
   "week_start": "2026-12-14",
-  "products": 15
+  "products": 20
  },
  {
   "brand": "rixo",
@@ -532,6 +538,12 @@
   "role": "international",
   "week_start": "2026-11-23",
   "products": 18
+ },
+ {
+  "brand": "rouje",
+  "role": "international",
+  "week_start": "2026-12-14",
+  "products": 1
  },
  {
   "brand": "skall",

@@ -2,12 +2,6 @@
  {
   "brand": "baum",
   "role": "self",
-  "week_start": "2026-09-21",
-  "products": 7
- },
- {
-  "brand": "baum",
-  "role": "self",
   "week_start": "2026-09-28",
   "products": 4
  },
@@ -66,6 +60,12 @@
   "products": 9
  },
  {
+  "brand": "baum",
+  "role": "self",
+  "week_start": "2026-12-14",
+  "products": 6
+ },
+ {
   "brand": "ceciliebahnsen",
   "role": "benchmark",
   "week_start": "2026-09-28",
@@ -111,7 +111,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-09-21",
-  "products": 2
+  "products": 1
  },
  {
   "brand": "day",
@@ -242,12 +242,6 @@
  {
   "brand": "madsnorgaard",
   "role": "peer",
-  "week_start": "2026-09-21",
-  "products": 4
- },
- {
-  "brand": "madsnorgaard",
-  "role": "peer",
   "week_start": "2026-09-28",
   "products": 4
  },
@@ -298,12 +292,6 @@
   "role": "peer",
   "week_start": "2026-12-14",
   "products": 16
- },
- {
-  "brand": "munthe",
-  "role": "peer",
-  "week_start": "2026-09-21",
-  "products": 1
  },
  {
   "brand": "munthe",

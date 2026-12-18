@@ -1,51 +1,37 @@
 [
  {
   "attribute": "category",
-  "value": "shirt",
-  "this_week": 58,
-  "baseline_median": 38.0,
-  "baseline_mad": 3.0
- },
- {
-  "attribute": "category",
   "value": "shorts",
-  "this_week": 10,
+  "this_week": 9,
   "baseline_median": 4.0,
-  "baseline_mad": 2.0
+  "baseline_mad": 1.5
  },
  {
   "attribute": "colour_family",
-  "value": "purple",
-  "this_week": 8,
-  "baseline_median": 4.5,
-  "baseline_mad": 0.5
+  "value": "navy",
+  "this_week": 25,
+  "baseline_median": 16.5,
+  "baseline_mad": 2.5
  },
  {
-  "attribute": "length",
-  "value": "cropped",
-  "this_week": 82,
-  "baseline_median": 63.5,
-  "baseline_mad": 6.0
- },
- {
-  "attribute": "material",
-  "value": "lace",
-  "this_week": 52,
-  "baseline_median": 35.5,
-  "baseline_mad": 5.5
+  "attribute": "occasion",
+  "value": "everyday",
+  "this_week": 91,
+  "baseline_median": 60.0,
+  "baseline_mad": 9.0
  },
  {
   "attribute": "occasion",
   "value": "outerwear",
-  "this_week": 153,
-  "baseline_median": 98.0,
-  "baseline_mad": 10.5
+  "this_week": 150,
+  "baseline_median": 93.5,
+  "baseline_mad": 12.5
  },
  {
   "attribute": "print",
   "value": "logo",
-  "this_week": 45,
-  "baseline_median": 19.5,
+  "this_week": 43,
+  "baseline_median": 18.0,
   "baseline_mad": 7.0
  }
 ]

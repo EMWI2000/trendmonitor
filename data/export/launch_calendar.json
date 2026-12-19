@@ -468,6 +468,12 @@
   "products": 1
  },
  {
+  "brand": "rodebjer",
+  "role": "international",
+  "week_start": "2026-12-14",
+  "products": 4
+ },
+ {
   "brand": "rouje",
   "role": "international",
   "week_start": "2026-09-28",

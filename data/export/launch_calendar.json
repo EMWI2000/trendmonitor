@@ -111,7 +111,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-09-28",
-  "products": 21
+  "products": 20
  },
  {
   "brand": "day",
@@ -232,12 +232,6 @@
   "role": "peer",
   "week_start": "2026-11-30",
   "products": 43
- },
- {
-  "brand": "madsnorgaard",
-  "role": "peer",
-  "week_start": "2026-09-28",
-  "products": 4
  },
  {
   "brand": "madsnorgaard",

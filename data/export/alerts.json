@@ -3,63 +3,91 @@
   "attribute": "category",
   "value": "shirt",
   "this_week": 59,
-  "baseline_median": 36.5,
-  "baseline_mad": 7.0
+  "baseline_median": 38.0,
+  "baseline_mad": 4.0
  },
  {
   "attribute": "colour_family",
   "value": "black",
-  "this_week": 196,
-  "baseline_median": 127.0,
-  "baseline_mad": 12.0
+  "this_week": 202,
+  "baseline_median": 130.5,
+  "baseline_mad": 13.5
  },
  {
   "attribute": "colour_family",
   "value": "red",
-  "this_week": 105,
-  "baseline_median": 74.0,
-  "baseline_mad": 7.5
+  "this_week": 111,
+  "baseline_median": 73.0,
+  "baseline_mad": 6.0
  },
  {
-  "attribute": "length",
-  "value": "full",
-  "this_week": 18,
-  "baseline_median": 13.0,
-  "baseline_mad": 1.5
+  "attribute": "material",
+  "value": "denim",
+  "this_week": 56,
+  "baseline_median": 34.5,
+  "baseline_mad": 6.0
  },
  {
   "attribute": "material",
   "value": "lace",
-  "this_week": 52,
-  "baseline_median": 35.5,
-  "baseline_mad": 4.0
+  "this_week": 48,
+  "baseline_median": 36.5,
+  "baseline_mad": 3.5
+ },
+ {
+  "attribute": "material",
+  "value": "leather",
+  "this_week": 35,
+  "baseline_median": 24.0,
+  "baseline_mad": 2.5
+ },
+ {
+  "attribute": "material",
+  "value": "satin",
+  "this_week": 13,
+  "baseline_median": 9.0,
+  "baseline_mad": 1.0
  },
  {
   "attribute": "material",
   "value": "wool",
-  "this_week": 83,
-  "baseline_median": 56.0,
-  "baseline_mad": 6.5
- },
- {
-  "attribute": "occasion",
-  "value": "everyday",
-  "this_week": 96,
-  "baseline_median": 63.0,
-  "baseline_mad": 11.0
+  "this_week": 87,
+  "baseline_median": 55.0,
+  "baseline_mad": 7.5
  },
  {
   "attribute": "occasion",
   "value": "outerwear",
-  "this_week": 167,
+  "this_week": 172,
   "baseline_median": 82.5,
-  "baseline_mad": 16.5
+  "baseline_mad": 15.5
+ },
+ {
+  "attribute": "occasion",
+  "value": "work",
+  "this_week": 80,
+  "baseline_median": 52.0,
+  "baseline_mad": 7.5
  },
  {
   "attribute": "print",
   "value": "abstract",
-  "this_week": 12,
-  "baseline_median": 8.0,
-  "baseline_mad": 1.0
+  "this_week": 11,
+  "baseline_median": 8.5,
+  "baseline_mad": 0.5
+ },
+ {
+  "attribute": "print",
+  "value": "logo",
+  "this_week": 44,
+  "baseline_median": 17.0,
+  "baseline_mad": 6.5
+ },
+ {
+  "attribute": "silhouette",
+  "value": "oversized",
+  "this_week": 91,
+  "baseline_median": 54.5,
+  "baseline_mad": 10.5
  }
 ]

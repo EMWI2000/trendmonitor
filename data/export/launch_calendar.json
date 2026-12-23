@@ -105,7 +105,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-09-28",
-  "products": 15
+  "products": 8
  },
  {
   "brand": "day",
@@ -302,12 +302,6 @@
  {
   "brand": "rabens",
   "role": "peer",
-  "week_start": "2026-09-28",
-  "products": 4
- },
- {
-  "brand": "rabens",
-  "role": "peer",
   "week_start": "2026-10-05",
   "products": 6
  },
@@ -423,7 +417,7 @@
   "brand": "rixo",
   "role": "international",
   "week_start": "2026-12-21",
-  "products": 25
+  "products": 26
  },
  {
   "brand": "rodebjer",

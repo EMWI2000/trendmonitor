@@ -1,7 +1,7 @@
 {
- "report_date": "2026-12-22",
- "week_start": "2026-12-16",
- "latest_snapshot_date": "2026-12-22",
+ "report_date": "2026-12-23",
+ "week_start": "2026-12-17",
+ "latest_snapshot_date": "2026-12-23",
  "snapshot_dates": [
   "2026-10-11",
   "2026-10-16",
@@ -69,7 +69,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "weeks_of_history": 10,
  "calibration": false,
@@ -327,5 +328,5 @@
   "state": "Udsolgt-tilstand er et øjebliksbillede af varianter uden lager i dag, ikke en bevægelse.",
   "self_excluded": "Referencebrandet indgår aldrig i udsolgt-indekset."
  },
- "generated_at": "2026-12-22T11:32:39+00:00"
+ "generated_at": "2026-12-23T11:37:47+00:00"
 }

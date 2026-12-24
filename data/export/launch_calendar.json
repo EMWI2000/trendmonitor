@@ -62,12 +62,6 @@
  {
   "brand": "ceciliebahnsen",
   "role": "benchmark",
-  "week_start": "2026-09-28",
-  "products": 75
- },
- {
-  "brand": "ceciliebahnsen",
-  "role": "benchmark",
   "week_start": "2026-10-26",
   "products": 1
  },
@@ -276,6 +270,12 @@
   "products": 16
  },
  {
+  "brand": "madsnorgaard",
+  "role": "peer",
+  "week_start": "2026-12-21",
+  "products": 6
+ },
+ {
   "brand": "munthe",
   "role": "peer",
   "week_start": "2026-10-05",
@@ -465,7 +465,7 @@
   "brand": "rouje",
   "role": "international",
   "week_start": "2026-09-28",
-  "products": 134
+  "products": 91
  },
  {
   "brand": "rouje",
@@ -512,12 +512,6 @@
  {
   "brand": "skall",
   "role": "peer",
-  "week_start": "2026-09-28",
-  "products": 1
- },
- {
-  "brand": "skall",
-  "role": "peer",
   "week_start": "2026-10-26",
   "products": 179
  },
@@ -538,12 +532,6 @@
   "role": "peer",
   "week_start": "2026-11-23",
   "products": 5
- },
- {
-  "brand": "stinegoya",
-  "role": "peer",
-  "week_start": "2026-09-28",
-  "products": 34
  },
  {
   "brand": "stinegoya",

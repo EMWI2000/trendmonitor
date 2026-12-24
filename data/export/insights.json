@@ -1,6 +1,6 @@
 {
- "report_date": "2026-12-23",
- "latest_snapshot_date": "2026-12-23",
+ "report_date": "2026-12-24",
+ "latest_snapshot_date": "2026-12-24",
  "self_brand": "baum",
  "self_name": "Baum und Pferdgarten",
  "calibration": false,
@@ -23,103 +23,126 @@
  },
  "items": [
   {
-   "kind": "strength",
-   "title": "Styrke at holde: anledning occasion",
-   "text": "Hos peers er 47 % af nyheder lanceret inden for 8 uger med occasion uden lager mod 36 % i gennemsnit (indeks 1.31, n=214). Baum und Pferdgarten har 48 % af sine live varianter i occasion mod peers' 17 %. 14 % af Baum und Pferdgartens egne occasion-varianter er uden lager.",
-   "action": "Sikr dybde og genopfyldning på occasion, og tjek størrelseskurven, så de små størrelser ikke løber tør først.",
-   "attribute": "occasion",
-   "value": "occasion",
+   "kind": "white_space",
+   "title": "Hvidt felt: silhuet wrap",
+   "text": "Hos peers er 45 % af alle live varianter med wrap uden lager mod 35 % i gennemsnit (indeks 1.28, n=257). Baum und Pferdgarten har 0 % af sine live varianter i wrap mod peers' 2 %.",
+   "action": "Test wrap i næste drop i begrænset dybde, og følg indekset ugentligt, før dybden øges.",
+   "attribute": "silhouette",
+   "value": "wrap",
+   "scope": "all",
+   "peer_index": 1.28,
+   "peer_n": 257,
+   "peer_live_n": 574,
+   "peer_share": 0.02020273124032099,
+   "peer_unavailable_share": 0.44773519163763065,
+   "avg_unavailable_share": 0.3450851948625474,
+   "self_share": 0.00031113876789047915,
+   "self_unavailable_share": 0.0,
+   "self_n": 1,
+   "strength": 3.9515364597471407,
+   "low_n": false,
+   "evidence": "sold_out_state[all] × positioning.mix; variants in the latest snapshot",
+   "rank": 1,
+   "attribute_label": "silhuet"
+  },
+  {
+   "kind": "white_space",
+   "title": "Hvidt felt: længde maxi",
+   "text": "Hos peers er 43 % af nyheder lanceret inden for 8 uger med maxi uden lager mod 34 % i gennemsnit (indeks 1.27, n=41). Baum und Pferdgarten har 0 % af sine live varianter i maxi mod peers' 5 %.",
+   "action": "Test maxi i næste drop i begrænset dybde, og følg indekset ugentligt, før dybden øges.",
+   "attribute": "length",
+   "value": "maxi",
    "scope": "new",
-   "peer_index": 1.309,
-   "peer_n": 214,
-   "peer_live_n": 458,
-   "peer_share": 0.17243975903614459,
-   "peer_unavailable_share": 0.4672489082969432,
-   "avg_unavailable_share": 0.3569277108433735,
-   "self_share": 0.48,
-   "self_unavailable_share": 0.14333333333333334,
-   "self_n": 300,
-   "strength": 3.939941251003138,
+   "peer_index": 1.273,
+   "peer_n": 41,
+   "peer_live_n": 95,
+   "peer_share": 0.04731075697211155,
+   "peer_unavailable_share": 0.43157894736842106,
+   "avg_unavailable_share": 0.3391434262948207,
+   "self_share": 0.0,
+   "self_unavailable_share": null,
+   "self_n": 0,
+   "strength": 1.5433280651700758,
    "low_n": false,
    "evidence": "sold_out_state[new] × positioning.mix; variants in the latest snapshot",
-   "rank": 1,
-   "attribute_label": "anledning"
+   "rank": 2,
+   "attribute_label": "længde"
   },
   {
    "kind": "sizes",
-   "title": "Størrelser, der løber tør først hos peers: 44, 32, 42",
-   "text": "44 er uden lager i 57 % af peers' varianter (Baum und Pferdgarten: 43 %); 32 er uden lager i 51 % af peers' varianter (Baum und Pferdgarten: 41 %); 42 er uden lager i 49 % af peers' varianter (Baum und Pferdgarten: 24 %). Gennemsnit på tværs af størrelser hos peers: 35 %.",
+   "title": "Størrelser, der løber tør først hos peers: 44, XXS, 32",
+   "text": "44 er uden lager i 52 % af peers' varianter (Baum und Pferdgarten: 43 %); XXS er uden lager i 48 % af peers' varianter (Baum und Pferdgarten: 37 %); 32 er uden lager i 45 % af peers' varianter (Baum und Pferdgarten: 41 %). Gennemsnit på tværs af størrelser hos peers: 34 %.",
    "action": "Tjek størrelseskurven i indkøbet: læg flere af de størrelser, hvis Baum und Pferdgartens egne tal viser samme mønster, og hold øje med dem i ugens udsolgt-events.",
    "sizes": [
     {
      "size": "44",
-     "peer_share": 0.574739281575898,
-     "peer_n": 863,
+     "peer_share": 0.520253164556962,
+     "peer_n": 1580,
      "self_share": 0.4326241134751773
     },
     {
-     "size": "32",
-     "peer_share": 0.5100154083204931,
-     "peer_n": 1298,
-     "self_share": 0.4148936170212766
+     "size": "XXS",
+     "peer_share": 0.4759535655058043,
+     "peer_n": 603,
+     "self_share": 0.3710691823899371
     },
     {
-     "size": "42",
-     "peer_share": 0.4891364902506964,
-     "peer_n": 1795,
-     "self_share": 0.24210526315789474
+     "size": "32",
+     "peer_share": 0.45156482861400893,
+     "peer_n": 2013,
+     "self_share": 0.4148936170212766
     }
    ],
-   "avg_unavailable_share": 0.3480651210364814,
-   "strength": 2.2667416053941665,
+   "avg_unavailable_share": 0.3386798057098927,
+   "strength": 1.8157335884706933,
    "low_n": false,
    "evidence": "size_depletion, peers aggregated per size; canonical alpha and numeric sizes only",
-   "rank": 2,
-   "attribute_label": null
-  },
-  {
-   "kind": "markdown",
-   "title": "Prispres: 2 af 11 peers har over halvdelen af varianterne nedsat",
-   "text": "Rixo (65 %), DAY Birger et Mikkelsen (53 %). Median rabat hos dem: 45 %. Baum und Pferdgarten: 0 % nedsat.",
-   "action": "Forvent prisfølsomme kunder i de kategorier, peers nedsætter. Hold fuldprisandelen på nyheder, og planlæg markdown-takten frem for at følge med ned.",
-   "peer_count": 2,
-   "peer_total": 11,
-   "self_share": 0.0,
-   "strength": 0.9090909090909092,
-   "low_n": false,
-   "evidence": "brands.markdown_share (compare_at_price > price) in the latest snapshot",
    "rank": 3,
    "attribute_label": null
   },
   {
+   "kind": "markdown",
+   "title": "Prispres: 3 af 12 peers har over halvdelen af varianterne nedsat",
+   "text": "Rixo (65 %), Munthe (55 %), DAY Birger et Mikkelsen (53 %). Median rabat hos dem: 50 %. Baum und Pferdgarten: 0 % nedsat.",
+   "action": "Forvent prisfølsomme kunder i de kategorier, peers nedsætter. Hold fuldprisandelen på nyheder, og planlæg markdown-takten frem for at følge med ned.",
+   "peer_count": 3,
+   "peer_total": 12,
+   "self_share": 0.0,
+   "strength": 1.25,
+   "low_n": false,
+   "evidence": "brands.markdown_share (compare_at_price > price) in the latest snapshot",
+   "rank": 4,
+   "attribute_label": null
+  },
+  {
    "kind": "nearest",
-   "title": "Nærmeste konkurrenter om samme kunde: DAY Birger et Mikkelsen, Mads Nørgaard, Rabens Saloner",
-   "text": "Mindste stilafstand til Baum und Pferdgarten: DAY Birger et Mikkelsen (stilafstand 0.31, prisindeks 0.60, overlap 54 %); Mads Nørgaard (stilafstand 0.32, prisindeks 0.45, overlap 46 %); Rabens Saloner (stilafstand 0.33, prisindeks 0.97, overlap 55 %).",
+   "title": "Nærmeste konkurrenter om samme kunde: Munthe, DAY Birger et Mikkelsen, Mads Nørgaard",
+   "text": "Mindste stilafstand til Baum und Pferdgarten: Munthe (stilafstand 0.31, prisindeks 0.80, overlap 50 %); DAY Birger et Mikkelsen (stilafstand 0.31, prisindeks 0.60, overlap 54 %); Mads Nørgaard (stilafstand 0.32, prisindeks 0.45, overlap 46 %).",
    "action": "Læs udsolgt-indekset mod disse brands først; det er dem, kunden vælger imellem på hylden.",
    "brands": [
     {
+     "brand": "munthe",
+     "style_distance": 0.30922200365975316,
+     "price_index": 0.803887399463807,
+     "overlap_with_self": 0.5
+    },
+    {
      "brand": "day",
-     "style_distance": 0.3133745051190513,
+     "style_distance": 0.3132276449124929,
      "price_index": 0.6032171581769437,
      "overlap_with_self": 0.5363636363636364
     },
     {
      "brand": "madsnorgaard",
-     "style_distance": 0.3231951003850455,
+     "style_distance": 0.3228894291732778,
      "price_index": 0.45,
-     "overlap_with_self": 0.4589041095890411
-    },
-    {
-     "brand": "rabens",
-     "style_distance": 0.3329045186370984,
-     "price_index": 0.975,
-     "overlap_with_self": 0.5526315789473685
+     "overlap_with_self": 0.4576271186440678
     }
    ],
    "strength": 1.0,
    "low_n": false,
    "evidence": "positioning.distances: weighted Jensen–Shannon distance on the attribute mix",
-   "rank": 4,
+   "rank": 5,
    "attribute_label": null
   }
  ]

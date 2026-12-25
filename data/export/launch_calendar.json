@@ -98,12 +98,6 @@
  {
   "brand": "day",
   "role": "peer",
-  "week_start": "2026-09-28",
-  "products": 8
- },
- {
-  "brand": "day",
-  "role": "peer",
   "week_start": "2026-10-05",
   "products": 27
  },
@@ -350,12 +344,6 @@
  {
   "brand": "rixo",
   "role": "international",
-  "week_start": "2026-09-28",
-  "products": 8
- },
- {
-  "brand": "rixo",
-  "role": "international",
   "week_start": "2026-10-05",
   "products": 2
  },
@@ -422,12 +410,6 @@
  {
   "brand": "rodebjer",
   "role": "international",
-  "week_start": "2026-09-28",
-  "products": 2
- },
- {
-  "brand": "rodebjer",
-  "role": "international",
   "week_start": "2026-10-05",
   "products": 1
  },
@@ -460,12 +442,6 @@
   "role": "international",
   "week_start": "2026-12-14",
   "products": 4
- },
- {
-  "brand": "rouje",
-  "role": "international",
-  "week_start": "2026-09-28",
-  "products": 91
  },
  {
   "brand": "rouje",

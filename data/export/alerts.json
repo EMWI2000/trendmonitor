@@ -1,16 +1,16 @@
 [
  {
-  "attribute": "colour_family",
-  "value": "red",
-  "this_week": 94,
-  "baseline_median": 70.0,
-  "baseline_mad": 6.5
+  "attribute": "category",
+  "value": "jacket",
+  "this_week": 53,
+  "baseline_median": 38.0,
+  "baseline_mad": 1.5
  },
  {
   "attribute": "length",
   "value": "full",
-  "this_week": 23,
+  "this_week": 20,
   "baseline_median": 12.5,
-  "baseline_mad": 2.0
+  "baseline_mad": 1.5
  }
 ]

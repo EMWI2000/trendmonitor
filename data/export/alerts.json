@@ -1,16 +1,51 @@
 [
  {
   "attribute": "category",
+  "value": "coat",
+  "this_week": 42,
+  "baseline_median": 24.5,
+  "baseline_mad": 3.5
+ },
+ {
+  "attribute": "category",
   "value": "jacket",
-  "this_week": 53,
+  "this_week": 56,
   "baseline_median": 38.0,
-  "baseline_mad": 1.5
+  "baseline_mad": 2.0
  },
  {
   "attribute": "length",
   "value": "full",
   "this_week": 20,
   "baseline_median": 12.5,
+  "baseline_mad": 0.5
+ },
+ {
+  "attribute": "occasion",
+  "value": "lounge",
+  "this_week": 88,
+  "baseline_median": 46.0,
+  "baseline_mad": 12.5
+ },
+ {
+  "attribute": "print",
+  "value": "dot",
+  "this_week": 28,
+  "baseline_median": 17.0,
   "baseline_mad": 1.5
+ },
+ {
+  "attribute": "print",
+  "value": "paisley",
+  "this_week": 6,
+  "baseline_median": 1.5,
+  "baseline_mad": 1.0
+ },
+ {
+  "attribute": "silhouette",
+  "value": "shift",
+  "this_week": 15,
+  "baseline_median": 6.5,
+  "baseline_mad": 1.0
  }
 ]

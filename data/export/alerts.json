@@ -2,211 +2,295 @@
  {
   "attribute": "category",
   "value": "coat",
-  "this_week": 47,
-  "baseline_median": 25.5,
-  "baseline_mad": 3.5
+  "this_week": 51,
+  "baseline_median": 26.0,
+  "baseline_mad": 4.0
  },
  {
   "attribute": "category",
   "value": "dress",
-  "this_week": 252,
-  "baseline_median": 135.0,
-  "baseline_mad": 19.5
+  "this_week": 297,
+  "baseline_median": 121.5,
+  "baseline_mad": 22.0
  },
  {
   "attribute": "category",
   "value": "jacket",
-  "this_week": 62,
-  "baseline_median": 36.0,
-  "baseline_mad": 5.5
+  "this_week": 71,
+  "baseline_median": 38.0,
+  "baseline_mad": 8.5
  },
  {
   "attribute": "category",
   "value": "knit",
-  "this_week": 103,
-  "baseline_median": 70.5,
-  "baseline_mad": 9.5
+  "this_week": 129,
+  "baseline_median": 72.5,
+  "baseline_mad": 13.5
  },
  {
   "attribute": "category",
-  "value": "shoes",
-  "this_week": 8,
-  "baseline_median": 4.0,
-  "baseline_mad": 1.0
+  "value": "top",
+  "this_week": 235,
+  "baseline_median": 159.0,
+  "baseline_mad": 21.0
  },
  {
   "attribute": "colour_family",
-  "value": "navy",
-  "this_week": 43,
-  "baseline_median": 18.0,
+  "value": "black",
+  "this_week": 229,
+  "baseline_median": 140.5,
+  "baseline_mad": 21.5
+ },
+ {
+  "attribute": "colour_family",
+  "value": "blue",
+  "this_week": 111,
+  "baseline_median": 54.0,
+  "baseline_mad": 12.5
+ },
+ {
+  "attribute": "colour_family",
+  "value": "brown",
+  "this_week": 99,
+  "baseline_median": 57.5,
+  "baseline_mad": 6.0
+ },
+ {
+  "attribute": "colour_family",
+  "value": "green",
+  "this_week": 31,
+  "baseline_median": 21.5,
   "baseline_mad": 2.5
  },
  {
   "attribute": "colour_family",
+  "value": "navy",
+  "this_week": 47,
+  "baseline_median": 18.0,
+  "baseline_mad": 3.5
+ },
+ {
+  "attribute": "colour_family",
   "value": "pink",
-  "this_week": 57,
-  "baseline_median": 23.5,
-  "baseline_mad": 7.0
+  "this_week": 66,
+  "baseline_median": 24.0,
+  "baseline_mad": 5.5
+ },
+ {
+  "attribute": "colour_family",
+  "value": "purple",
+  "this_week": 11,
+  "baseline_median": 5.0,
+  "baseline_mad": 1.5
  },
  {
   "attribute": "colour_family",
   "value": "red",
-  "this_week": 124,
-  "baseline_median": 74.5,
-  "baseline_mad": 8.0
+  "this_week": 138,
+  "baseline_median": 73.5,
+  "baseline_mad": 6.5
  },
  {
   "attribute": "colour_family",
   "value": "yellow",
-  "this_week": 17,
-  "baseline_median": 9.5,
-  "baseline_mad": 2.0
- },
- {
-  "attribute": "length",
-  "value": "full",
-  "this_week": 20,
-  "baseline_median": 13.0,
+  "this_week": 21,
+  "baseline_median": 8.5,
   "baseline_mad": 1.5
  },
  {
   "attribute": "length",
+  "value": "full",
+  "this_week": 23,
+  "baseline_median": 12.5,
+  "baseline_mad": 2.5
+ },
+ {
+  "attribute": "length",
   "value": "knee",
-  "this_week": 9,
+  "this_week": 13,
   "baseline_median": 3.5,
   "baseline_mad": 1.5
  },
  {
   "attribute": "length",
   "value": "maxi",
-  "this_week": 46,
-  "baseline_median": 35.0,
-  "baseline_mad": 3.5
+  "this_week": 57,
+  "baseline_median": 33.5,
+  "baseline_mad": 4.5
  },
  {
   "attribute": "length",
   "value": "midi",
-  "this_week": 208,
-  "baseline_median": 97.5,
-  "baseline_mad": 17.5
+  "this_week": 245,
+  "baseline_median": 92.0,
+  "baseline_mad": 17.0
  },
  {
   "attribute": "length",
   "value": "mini",
-  "this_week": 101,
-  "baseline_median": 60.5,
+  "this_week": 111,
+  "baseline_median": 61.5,
   "baseline_mad": 12.0
  },
  {
   "attribute": "material",
-  "value": "knitwear",
-  "this_week": 88,
-  "baseline_median": 49.0,
-  "baseline_mad": 6.5
+  "value": "cotton",
+  "this_week": 269,
+  "baseline_median": 156.0,
+  "baseline_mad": 26.0
  },
  {
   "attribute": "material",
-  "value": "sequin",
-  "this_week": 5,
-  "baseline_median": 3.5,
-  "baseline_mad": 0.5
+  "value": "knitwear",
+  "this_week": 112,
+  "baseline_median": 45.5,
+  "baseline_mad": 4.5
+ },
+ {
+  "attribute": "material",
+  "value": "lace",
+  "this_week": 47,
+  "baseline_median": 36.5,
+  "baseline_mad": 3.5
+ },
+ {
+  "attribute": "material",
+  "value": "satin",
+  "this_week": 13,
+  "baseline_median": 8.5,
+  "baseline_mad": 1.5
  },
  {
   "attribute": "material",
   "value": "silk",
-  "this_week": 81,
+  "this_week": 94,
   "baseline_median": 48.5,
-  "baseline_mad": 10.0
+  "baseline_mad": 9.0
+ },
+ {
+  "attribute": "material",
+  "value": "viscose",
+  "this_week": 165,
+  "baseline_median": 87.5,
+  "baseline_mad": 25.5
+ },
+ {
+  "attribute": "material",
+  "value": "wool",
+  "this_week": 97,
+  "baseline_median": 59.5,
+  "baseline_mad": 12.0
  },
  {
   "attribute": "occasion",
   "value": "everyday",
-  "this_week": 105,
-  "baseline_median": 70.5,
-  "baseline_mad": 11.0
+  "this_week": 133,
+  "baseline_median": 72.0,
+  "baseline_mad": 14.0
  },
  {
   "attribute": "occasion",
   "value": "lounge",
-  "this_week": 102,
-  "baseline_median": 47.0,
-  "baseline_mad": 9.5
+  "this_week": 107,
+  "baseline_median": 46.0,
+  "baseline_mad": 12.5
  },
  {
   "attribute": "occasion",
   "value": "occasion",
-  "this_week": 183,
-  "baseline_median": 105.5,
-  "baseline_mad": 14.5
+  "this_week": 219,
+  "baseline_median": 93.5,
+  "baseline_mad": 15.0
+ },
+ {
+  "attribute": "occasion",
+  "value": "work",
+  "this_week": 105,
+  "baseline_median": 52.0,
+  "baseline_mad": 7.5
  },
  {
   "attribute": "print",
   "value": "abstract",
-  "this_week": 21,
+  "this_week": 24,
   "baseline_median": 9.0,
   "baseline_mad": 1.0
  },
  {
   "attribute": "print",
+  "value": "check",
+  "this_week": 25,
+  "baseline_median": 16.5,
+  "baseline_mad": 2.0
+ },
+ {
+  "attribute": "print",
   "value": "dot",
-  "this_week": 40,
-  "baseline_median": 17.5,
-  "baseline_mad": 1.5
+  "this_week": 45,
+  "baseline_median": 17.0,
+  "baseline_mad": 2.0
  },
  {
   "attribute": "print",
   "value": "floral",
-  "this_week": 144,
-  "baseline_median": 74.0,
-  "baseline_mad": 10.5
+  "this_week": 155,
+  "baseline_median": 74.5,
+  "baseline_mad": 11.5
  },
  {
   "attribute": "print",
   "value": "other-print",
-  "this_week": 288,
-  "baseline_median": 149.5,
-  "baseline_mad": 24.5
+  "this_week": 339,
+  "baseline_median": 146.0,
+  "baseline_mad": 19.0
  },
  {
   "attribute": "print",
   "value": "paisley",
-  "this_week": 10,
-  "baseline_median": 1.0,
+  "this_week": 16,
+  "baseline_median": 0.5,
   "baseline_mad": 0.5
  },
  {
   "attribute": "silhouette",
   "value": "a-line",
-  "this_week": 45,
-  "baseline_median": 22.0,
-  "baseline_mad": 4.0
+  "this_week": 61,
+  "baseline_median": 20.0,
+  "baseline_mad": 4.5
+ },
+ {
+  "attribute": "silhouette",
+  "value": "fitted",
+  "this_week": 190,
+  "baseline_median": 119.0,
+  "baseline_mad": 13.5
  },
  {
   "attribute": "silhouette",
   "value": "relaxed",
-  "this_week": 171,
-  "baseline_median": 123.5,
-  "baseline_mad": 12.5
+  "this_week": 223,
+  "baseline_median": 120.0,
+  "baseline_mad": 10.0
  },
  {
   "attribute": "silhouette",
   "value": "shift",
-  "this_week": 17,
-  "baseline_median": 8.0,
-  "baseline_mad": 1.0
+  "this_week": 19,
+  "baseline_median": 8.5,
+  "baseline_mad": 0.5
  },
  {
   "attribute": "sleeve",
   "value": "long",
-  "this_week": 291,
-  "baseline_median": 148.5,
-  "baseline_mad": 23.5
+  "this_week": 350,
+  "baseline_median": 153.0,
+  "baseline_mad": 22.0
  },
  {
   "attribute": "sleeve",
   "value": "short",
-  "this_week": 137,
+  "this_week": 161,
   "baseline_median": 74.0,
-  "baseline_mad": 13.0
+  "baseline_mad": 5.5
  }
 ]

@@ -93,7 +93,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-10-05",
-  "products": 24
+  "products": 6
  },
  {
   "brand": "day",
@@ -267,7 +267,7 @@
   "brand": "munthe",
   "role": "peer",
   "week_start": "2026-10-05",
-  "products": 77
+  "products": 13
  },
  {
   "brand": "munthe",
@@ -339,7 +339,7 @@
   "brand": "rixo",
   "role": "international",
   "week_start": "2026-10-05",
-  "products": 2
+  "products": 1
  },
  {
   "brand": "rixo",

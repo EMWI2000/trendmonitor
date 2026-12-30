@@ -1818,5 +1818,135 @@
   "pages": 2,
   "seconds": 4.9,
   "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "baum",
+  "status": "ok",
+  "products": 541,
+  "variants": 3470,
+  "pages": 3,
+  "seconds": 6.8,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "ceciliebahnsen",
+  "status": "ok",
+  "products": 486,
+  "variants": 2179,
+  "pages": 2,
+  "seconds": 4.6,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "day",
+  "status": "ok",
+  "products": 793,
+  "variants": 5060,
+  "pages": 4,
+  "seconds": 10.7,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "designersremix",
+  "status": "ok",
+  "products": 91,
+  "variants": 442,
+  "pages": 1,
+  "seconds": 2.8,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "herskind",
+  "status": "ok",
+  "products": 1423,
+  "variants": 3778,
+  "pages": 6,
+  "seconds": 15.4,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "madsnorgaard",
+  "status": "ok",
+  "products": 2015,
+  "variants": 4025,
+  "pages": 9,
+  "seconds": 20.1,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "munthe",
+  "status": "ok",
+  "products": 3073,
+  "variants": 5177,
+  "pages": 13,
+  "seconds": 31.6,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "rabens",
+  "status": "ok",
+  "products": 544,
+  "variants": 1566,
+  "pages": 3,
+  "seconds": 9.1,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "rixo",
+  "status": "ok",
+  "products": 833,
+  "variants": 5153,
+  "pages": 4,
+  "seconds": 9.7,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "rodebjer",
+  "status": "ok",
+  "products": 328,
+  "variants": 1058,
+  "pages": 2,
+  "seconds": 5.1,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "rouje",
+  "status": "ok",
+  "products": 645,
+  "variants": 2561,
+  "pages": 3,
+  "seconds": 7.8,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "skall",
+  "status": "ok",
+  "products": 444,
+  "variants": 2702,
+  "pages": 2,
+  "seconds": 5.3,
+  "error": null
+ },
+ {
+  "run_date": "2026-12-30",
+  "brand": "stinegoya",
+  "status": "ok",
+  "products": 281,
+  "variants": 1841,
+  "pages": 2,
+  "seconds": 4.8,
+  "error": null
  }
 ]

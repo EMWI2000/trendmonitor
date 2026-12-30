@@ -93,7 +93,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-10-05",
-  "products": 6
+  "products": 4
  },
  {
   "brand": "day",
@@ -105,7 +105,7 @@
   "brand": "day",
   "role": "peer",
   "week_start": "2026-10-19",
-  "products": 85
+  "products": 84
  },
  {
   "brand": "day",
@@ -286,12 +286,6 @@
   "role": "peer",
   "week_start": "2026-11-16",
   "products": 30
- },
- {
-  "brand": "rabens",
-  "role": "peer",
-  "week_start": "2026-10-05",
-  "products": 5
  },
  {
   "brand": "rabens",

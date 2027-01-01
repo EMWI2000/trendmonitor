@@ -314,12 +314,6 @@
  {
   "brand": "rixo",
   "role": "international",
-  "week_start": "2026-10-05",
-  "products": 1
- },
- {
-  "brand": "rixo",
-  "role": "international",
   "week_start": "2026-10-12",
   "products": 18
  },
@@ -454,6 +448,12 @@
   "role": "international",
   "week_start": "2026-12-14",
   "products": 1
+ },
+ {
+  "brand": "rouje",
+  "role": "international",
+  "week_start": "2026-12-28",
+  "products": 307
  },
  {
   "brand": "skall",

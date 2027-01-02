@@ -12,16 +12,16 @@
   "role": "self",
   "size": "34",
   "live_variants": 286,
-  "unavailable_variants": 60.0,
-  "unavailable_share": 0.2097902097902098
+  "unavailable_variants": 61.0,
+  "unavailable_share": 0.21328671328671328
  },
  {
   "brand": "baum",
   "role": "self",
   "size": "36",
   "live_variants": 286,
-  "unavailable_variants": 41.0,
-  "unavailable_share": 0.14335664335664336
+  "unavailable_variants": 43.0,
+  "unavailable_share": 0.15034965034965034
  },
  {
   "brand": "baum",
@@ -68,8 +68,8 @@
   "role": "self",
   "size": "M",
   "live_variants": 167,
-  "unavailable_variants": 32.0,
-  "unavailable_share": 0.19161676646706588
+  "unavailable_variants": 34.0,
+  "unavailable_share": 0.20359281437125748
  },
  {
   "brand": "baum",
@@ -92,8 +92,8 @@
   "role": "self",
   "size": "XL",
   "live_variants": 166,
-  "unavailable_variants": 53.0,
-  "unavailable_share": 0.3192771084337349
+  "unavailable_variants": 55.0,
+  "unavailable_share": 0.3313253012048193
  },
  {
   "brand": "baum",
@@ -260,8 +260,8 @@
   "role": "benchmark",
   "size": "M",
   "live_variants": 79,
-  "unavailable_variants": 13.0,
-  "unavailable_share": 0.16455696202531644
+  "unavailable_variants": 14.0,
+  "unavailable_share": 0.17721518987341772
  },
  {
   "brand": "ceciliebahnsen",
@@ -444,8 +444,8 @@
   "role": "peer",
   "size": "32",
   "live_variants": 542,
-  "unavailable_variants": 191.0,
-  "unavailable_share": 0.35239852398523985
+  "unavailable_variants": 192.0,
+  "unavailable_share": 0.35424354243542433
  },
  {
   "brand": "day",
@@ -460,16 +460,16 @@
   "role": "peer",
   "size": "34",
   "live_variants": 528,
-  "unavailable_variants": 146.0,
-  "unavailable_share": 0.2765151515151515
+  "unavailable_variants": 147.0,
+  "unavailable_share": 0.2784090909090909
  },
  {
   "brand": "day",
   "role": "peer",
   "size": "36",
   "live_variants": 535,
-  "unavailable_variants": 185.0,
-  "unavailable_share": 0.34579439252336447
+  "unavailable_variants": 186.0,
+  "unavailable_share": 0.34766355140186916
  },
  {
   "brand": "day",
@@ -484,8 +484,8 @@
   "role": "peer",
   "size": "38",
   "live_variants": 535,
-  "unavailable_variants": 184.0,
-  "unavailable_share": 0.34392523364485983
+  "unavailable_variants": 190.0,
+  "unavailable_share": 0.35514018691588783
  },
  {
   "brand": "day",
@@ -524,8 +524,8 @@
   "role": "peer",
   "size": "44",
   "live_variants": 527,
-  "unavailable_variants": 302.0,
-  "unavailable_share": 0.573055028462998
+  "unavailable_variants": 305.0,
+  "unavailable_share": 0.5787476280834914
  },
  {
   "brand": "day",
@@ -540,8 +540,8 @@
   "role": "peer",
   "size": "M",
   "live_variants": 224,
-  "unavailable_variants": 98.0,
-  "unavailable_share": 0.4375
+  "unavailable_variants": 99.0,
+  "unavailable_share": 0.4419642857142857
  },
  {
   "brand": "day",
@@ -604,16 +604,16 @@
   "role": "peer",
   "size": "XXL",
   "live_variants": 80,
-  "unavailable_variants": 45.0,
-  "unavailable_share": 0.5625
+  "unavailable_variants": 46.0,
+  "unavailable_share": 0.575
  },
  {
   "brand": "day",
   "role": "peer",
   "size": "XXS",
   "live_variants": 214,
-  "unavailable_variants": 83.0,
-  "unavailable_share": 0.3878504672897196
+  "unavailable_variants": 84.0,
+  "unavailable_share": 0.3925233644859813
  },
  {
   "brand": "designersremix",
@@ -876,8 +876,8 @@
   "role": "peer",
   "size": "S",
   "live_variants": 159,
-  "unavailable_variants": 84.0,
-  "unavailable_share": 0.5283018867924528
+  "unavailable_variants": 85.0,
+  "unavailable_share": 0.5345911949685535
  },
  {
   "brand": "herskind",
@@ -924,16 +924,16 @@
   "role": "peer",
   "size": "36",
   "live_variants": 189,
-  "unavailable_variants": 32.0,
-  "unavailable_share": 0.1693121693121693
+  "unavailable_variants": 33.0,
+  "unavailable_share": 0.1746031746031746
  },
  {
   "brand": "madsnorgaard",
   "role": "peer",
   "size": "38",
   "live_variants": 189,
-  "unavailable_variants": 40.0,
-  "unavailable_share": 0.21164021164021163
+  "unavailable_variants": 41.0,
+  "unavailable_share": 0.21693121693121692
  },
  {
   "brand": "madsnorgaard",
@@ -948,8 +948,8 @@
   "role": "peer",
   "size": "42",
   "live_variants": 189,
-  "unavailable_variants": 52.0,
-  "unavailable_share": 0.2751322751322751
+  "unavailable_variants": 54.0,
+  "unavailable_share": 0.2857142857142857
  },
  {
   "brand": "madsnorgaard",
@@ -964,16 +964,16 @@
   "role": "peer",
   "size": "46",
   "live_variants": 189,
-  "unavailable_variants": 81.0,
-  "unavailable_share": 0.42857142857142855
+  "unavailable_variants": 82.0,
+  "unavailable_share": 0.43386243386243384
  },
  {
   "brand": "madsnorgaard",
   "role": "peer",
   "size": "48",
   "live_variants": 189,
-  "unavailable_variants": 95.0,
-  "unavailable_share": 0.5026455026455027
+  "unavailable_variants": 97.0,
+  "unavailable_share": 0.5132275132275133
  },
  {
   "brand": "madsnorgaard",
@@ -988,8 +988,8 @@
   "role": "peer",
   "size": "M",
   "live_variants": 290,
-  "unavailable_variants": 127.0,
-  "unavailable_share": 0.4379310344827586
+  "unavailable_variants": 130.0,
+  "unavailable_share": 0.4482758620689655
  },
  {
   "brand": "madsnorgaard",
@@ -1012,8 +1012,8 @@
   "role": "peer",
   "size": "S",
   "live_variants": 290,
-  "unavailable_variants": 123.0,
-  "unavailable_share": 0.4241379310344828
+  "unavailable_variants": 125.0,
+  "unavailable_share": 0.43103448275862066
  },
  {
   "brand": "madsnorgaard",
@@ -1028,16 +1028,16 @@
   "role": "peer",
   "size": "XL",
   "live_variants": 290,
-  "unavailable_variants": 119.0,
-  "unavailable_share": 0.4103448275862069
+  "unavailable_variants": 121.0,
+  "unavailable_share": 0.41724137931034483
  },
  {
   "brand": "madsnorgaard",
   "role": "peer",
   "size": "XS",
   "live_variants": 290,
-  "unavailable_variants": 77.0,
-  "unavailable_share": 0.2655172413793103
+  "unavailable_variants": 81.0,
+  "unavailable_share": 0.2793103448275862
  },
  {
   "brand": "madsnorgaard",
@@ -1052,72 +1052,72 @@
   "role": "peer",
   "size": "XXL",
   "live_variants": 290,
-  "unavailable_variants": 117.0,
-  "unavailable_share": 0.40344827586206894
+  "unavailable_variants": 118.0,
+  "unavailable_share": 0.4068965517241379
  },
  {
   "brand": "madsnorgaard",
   "role": "peer",
   "size": "XXXL",
   "live_variants": 291,
-  "unavailable_variants": 134.0,
-  "unavailable_share": 0.46048109965635736
+  "unavailable_variants": 135.0,
+  "unavailable_share": 0.4639175257731959
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "32",
-  "live_variants": 701,
-  "unavailable_variants": 247.0,
-  "unavailable_share": 0.35235378031383735
+  "live_variants": 698,
+  "unavailable_variants": 244.0,
+  "unavailable_share": 0.3495702005730659
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "34",
-  "live_variants": 702,
-  "unavailable_variants": 143.0,
-  "unavailable_share": 0.2037037037037037
+  "live_variants": 699,
+  "unavailable_variants": 140.0,
+  "unavailable_share": 0.20028612303290416
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "36",
-  "live_variants": 702,
-  "unavailable_variants": 163.0,
-  "unavailable_share": 0.23219373219373218
+  "live_variants": 699,
+  "unavailable_variants": 160.0,
+  "unavailable_share": 0.22889842632331903
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "38",
-  "live_variants": 702,
-  "unavailable_variants": 170.0,
-  "unavailable_share": 0.24216524216524216
+  "live_variants": 699,
+  "unavailable_variants": 172.0,
+  "unavailable_share": 0.24606580829756797
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "40",
-  "live_variants": 702,
-  "unavailable_variants": 194.0,
-  "unavailable_share": 0.27635327635327633
+  "live_variants": 699,
+  "unavailable_variants": 192.0,
+  "unavailable_share": 0.27467811158798283
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "42",
-  "live_variants": 702,
-  "unavailable_variants": 239.0,
-  "unavailable_share": 0.34045584045584043
+  "live_variants": 699,
+  "unavailable_variants": 237.0,
+  "unavailable_share": 0.33905579399141633
  },
  {
   "brand": "munthe",
   "role": "peer",
   "size": "44",
-  "live_variants": 702,
-  "unavailable_variants": 336.0,
-  "unavailable_share": 0.47863247863247865
+  "live_variants": 699,
+  "unavailable_variants": 338.0,
+  "unavailable_share": 0.48354792560801146
  },
  {
   "brand": "munthe",
@@ -1235,9 +1235,9 @@
   "brand": "rabens",
   "role": "peer",
   "size": "L",
-  "live_variants": 279,
-  "unavailable_variants": 62.0,
-  "unavailable_share": 0.2222222222222222
+  "live_variants": 278,
+  "unavailable_variants": 64.0,
+  "unavailable_share": 0.2302158273381295
  },
  {
   "brand": "rabens",
@@ -1251,9 +1251,9 @@
   "brand": "rabens",
   "role": "peer",
   "size": "M",
-  "live_variants": 279,
-  "unavailable_variants": 67.0,
-  "unavailable_share": 0.24014336917562723
+  "live_variants": 278,
+  "unavailable_variants": 69.0,
+  "unavailable_share": 0.24820143884892087
  },
  {
   "brand": "rabens",
@@ -1275,33 +1275,33 @@
   "brand": "rabens",
   "role": "peer",
   "size": "S",
-  "live_variants": 279,
+  "live_variants": 278,
   "unavailable_variants": 55.0,
-  "unavailable_share": 0.1971326164874552
+  "unavailable_share": 0.19784172661870503
  },
  {
   "brand": "rabens",
   "role": "peer",
   "size": "S/M",
   "live_variants": 44,
-  "unavailable_variants": 9.0,
-  "unavailable_share": 0.20454545454545456
+  "unavailable_variants": 10.0,
+  "unavailable_share": 0.22727272727272727
  },
  {
   "brand": "rabens",
   "role": "peer",
   "size": "XL",
-  "live_variants": 277,
-  "unavailable_variants": 113.0,
-  "unavailable_share": 0.40794223826714804
+  "live_variants": 276,
+  "unavailable_variants": 114.0,
+  "unavailable_share": 0.41304347826086957
  },
  {
   "brand": "rabens",
   "role": "peer",
   "size": "XS",
-  "live_variants": 278,
+  "live_variants": 277,
   "unavailable_variants": 75.0,
-  "unavailable_share": 0.2697841726618705
+  "unavailable_share": 0.27075812274368233
  },
  {
   "brand": "rabens",
@@ -1356,8 +1356,8 @@
   "role": "international",
   "size": "L",
   "live_variants": 204,
-  "unavailable_variants": 58.0,
-  "unavailable_share": 0.28431372549019607
+  "unavailable_variants": 59.0,
+  "unavailable_share": 0.28921568627450983
  },
  {
   "brand": "rodebjer",
@@ -1380,24 +1380,24 @@
   "role": "international",
   "size": "S",
   "live_variants": 204,
-  "unavailable_variants": 48.0,
-  "unavailable_share": 0.23529411764705882
+  "unavailable_variants": 49.0,
+  "unavailable_share": 0.24019607843137256
  },
  {
   "brand": "rodebjer",
   "role": "international",
   "size": "XL",
   "live_variants": 204,
-  "unavailable_variants": 56.0,
-  "unavailable_share": 0.27450980392156865
+  "unavailable_variants": 57.0,
+  "unavailable_share": 0.27941176470588236
  },
  {
   "brand": "rodebjer",
   "role": "international",
   "size": "XS",
   "live_variants": 204,
-  "unavailable_variants": 31.0,
-  "unavailable_share": 0.15196078431372548
+  "unavailable_variants": 32.0,
+  "unavailable_share": 0.1568627450980392
  },
  {
   "brand": "rodebjer",
@@ -1420,8 +1420,8 @@
   "role": "international",
   "size": "24",
   "live_variants": 38,
-  "unavailable_variants": 12.0,
-  "unavailable_share": 0.3157894736842105
+  "unavailable_variants": 13.0,
+  "unavailable_share": 0.34210526315789475
  },
  {
   "brand": "rouje",
@@ -1436,8 +1436,8 @@
   "role": "international",
   "size": "26",
   "live_variants": 38,
-  "unavailable_variants": 16.0,
-  "unavailable_share": 0.42105263157894735
+  "unavailable_variants": 18.0,
+  "unavailable_share": 0.47368421052631576
  },
  {
   "brand": "rouje",
@@ -1452,16 +1452,16 @@
   "role": "international",
   "size": "28",
   "live_variants": 38,
-  "unavailable_variants": 16.0,
-  "unavailable_share": 0.42105263157894735
+  "unavailable_variants": 17.0,
+  "unavailable_share": 0.4473684210526316
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "29",
   "live_variants": 38,
-  "unavailable_variants": 19.0,
-  "unavailable_share": 0.5
+  "unavailable_variants": 20.0,
+  "unavailable_share": 0.5263157894736842
  },
  {
   "brand": "rouje",
@@ -1476,8 +1476,8 @@
   "role": "international",
   "size": "31",
   "live_variants": 38,
-  "unavailable_variants": 9.0,
-  "unavailable_share": 0.23684210526315788
+  "unavailable_variants": 10.0,
+  "unavailable_share": 0.2631578947368421
  },
  {
   "brand": "rouje",
@@ -1500,32 +1500,32 @@
   "role": "international",
   "size": "34",
   "live_variants": 695,
-  "unavailable_variants": 153.0,
-  "unavailable_share": 0.22014388489208633
+  "unavailable_variants": 171.0,
+  "unavailable_share": 0.2460431654676259
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "36",
   "live_variants": 701,
-  "unavailable_variants": 137.0,
-  "unavailable_share": 0.19543509272467904
+  "unavailable_variants": 160.0,
+  "unavailable_share": 0.2282453637660485
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "37",
   "live_variants": 44,
-  "unavailable_variants": 15.0,
-  "unavailable_share": 0.3409090909090909
+  "unavailable_variants": 16.0,
+  "unavailable_share": 0.36363636363636365
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "38",
   "live_variants": 701,
-  "unavailable_variants": 158.0,
-  "unavailable_share": 0.2253922967189729
+  "unavailable_variants": 188.0,
+  "unavailable_share": 0.268188302425107
  },
  {
   "brand": "rouje",
@@ -1540,40 +1540,40 @@
   "role": "international",
   "size": "40",
   "live_variants": 701,
-  "unavailable_variants": 156.0,
-  "unavailable_share": 0.2225392296718973
+  "unavailable_variants": 174.0,
+  "unavailable_share": 0.24821683309557774
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "41",
   "live_variants": 44,
-  "unavailable_variants": 12.0,
-  "unavailable_share": 0.2727272727272727
+  "unavailable_variants": 13.0,
+  "unavailable_share": 0.29545454545454547
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "42",
   "live_variants": 657,
-  "unavailable_variants": 117.0,
-  "unavailable_share": 0.1780821917808219
+  "unavailable_variants": 133.0,
+  "unavailable_share": 0.2024353120243531
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "44",
   "live_variants": 309,
-  "unavailable_variants": 185.0,
-  "unavailable_share": 0.598705501618123
+  "unavailable_variants": 187.0,
+  "unavailable_share": 0.6051779935275081
  },
  {
   "brand": "rouje",
   "role": "international",
   "size": "L",
   "live_variants": 49,
-  "unavailable_variants": 17.0,
-  "unavailable_share": 0.3469387755102041
+  "unavailable_variants": 19.0,
+  "unavailable_share": 0.3877551020408163
  },
  {
   "brand": "rouje",
@@ -1588,8 +1588,8 @@
   "role": "international",
   "size": "S",
   "live_variants": 49,
-  "unavailable_variants": 20.0,
-  "unavailable_share": 0.40816326530612246
+  "unavailable_variants": 23.0,
+  "unavailable_share": 0.46938775510204084
  },
  {
   "brand": "rouje",
@@ -1732,8 +1732,8 @@
   "role": "peer",
   "size": "40",
   "live_variants": 225,
-  "unavailable_variants": 30.0,
-  "unavailable_share": 0.13333333333333333
+  "unavailable_variants": 31.0,
+  "unavailable_share": 0.13777777777777778
  },
  {
   "brand": "skall",
@@ -1940,16 +1940,16 @@
   "role": "peer",
   "size": "L",
   "live_variants": 214,
-  "unavailable_variants": 22.0,
-  "unavailable_share": 0.102803738317757
+  "unavailable_variants": 23.0,
+  "unavailable_share": 0.10747663551401869
  },
  {
   "brand": "stinegoya",
   "role": "peer",
   "size": "M",
   "live_variants": 214,
-  "unavailable_variants": 31.0,
-  "unavailable_share": 0.14485981308411214
+  "unavailable_variants": 32.0,
+  "unavailable_share": 0.14953271028037382
  },
  {
   "brand": "stinegoya",
@@ -1980,16 +1980,16 @@
   "role": "peer",
   "size": "XL",
   "live_variants": 214,
-  "unavailable_variants": 18.0,
-  "unavailable_share": 0.08411214953271028
+  "unavailable_variants": 19.0,
+  "unavailable_share": 0.08878504672897196
  },
  {
   "brand": "stinegoya",
   "role": "peer",
   "size": "XS",
   "live_variants": 214,
-  "unavailable_variants": 27.0,
-  "unavailable_share": 0.1261682242990654
+  "unavailable_variants": 28.0,
+  "unavailable_share": 0.1308411214953271
  },
  {
   "brand": "stinegoya",
@@ -2004,23 +2004,23 @@
   "role": "peer",
   "size": "XXL",
   "live_variants": 214,
-  "unavailable_variants": 18.0,
-  "unavailable_share": 0.08411214953271028
+  "unavailable_variants": 21.0,
+  "unavailable_share": 0.09813084112149532
  },
  {
   "brand": "stinegoya",
   "role": "peer",
   "size": "XXS",
   "live_variants": 214,
-  "unavailable_variants": 57.0,
-  "unavailable_share": 0.26635514018691586
+  "unavailable_variants": 58.0,
+  "unavailable_share": 0.27102803738317754
  },
  {
   "brand": "stinegoya",
   "role": "peer",
   "size": "XXXL",
   "live_variants": 214,
-  "unavailable_variants": 53.0,
-  "unavailable_share": 0.24766355140186916
+  "unavailable_variants": 54.0,
+  "unavailable_share": 0.2523364485981308
  }
 ]
